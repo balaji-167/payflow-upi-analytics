@@ -1,0 +1,9 @@
+year,month,phonepe_vol_mn,googlepay_vol_mn,paytm_vol_mn,total_all_apps_vol_mn,phonepe_true_share_pct,googlepay_true_share_pct,paytm_true_share_pct,others_true_share_pct,source
+2022,Jan,2140.28,1584.2,710.28,4708.28,45.5,33.6,15.1,5.8,NPCI UPI APPS tab (verified from Excel download)
+2022,Apr,2616.26,1914.77,851.61,5682.79,46.0,33.7,15.0,5.3,NPCI UPI APPS tab (verified from Excel download)
+2022,Jul,2993.83,2130.63,933.88,6392.76,46.8,33.3,14.6,5.3,NPCI UPI APPS tab (verified from Excel download)
+2022,Oct,3452.87,2496.42,1109.6,7414.33,46.6,33.7,15.0,4.7,NPCI UPI APPS tab (verified from Excel download)
+2023,Jan,3802.67,2782.42,1190.89,8142.85,46.7,34.2,14.6,4.5,NPCI UPI APPS tab (verified from Excel download)
+2023,Apr,4216.99,3109.24,1299.25,9003.64,46.8,34.5,14.4,4.3,NPCI UPI APPS tab (verified from Excel download)
+2023,Jul,4743.66,3494.64,1393.66,10077.36,47.1,34.7,13.8,4.4,NPCI UPI APPS tab (verified from Excel download)
+2023,Oct,5337.96,4139.92,1544.41,11531.58,46.3,35.9,13.4,4.4,NPCI UPI APPS tab (verified from Excel download)

@@ -1,0 +1,35 @@
+version: 2
+
+sources:
+  # The simulated PayFlow app data
+  - name: raw
+    database: PAYFLOW
+    schema: RAW
+    tables:
+      - name: users
+      - name: transactions
+      - name: sessions
+      - name: ab_experiment
+
+  # Real, published NPCI / PhonePe Pulse market data — kept in its own
+  # physical schema, separate from the simulated app data above.
+  - name: raw_competitor
+    database: PAYFLOW
+    schema: RAW_COMPETITOR
+    tables:
+      - name: npci_upi_monthly_stats
+      - name: upi_india_historical
+      - name: npci_challenger_apps
+      - name: npci_top3_market_share
+      - name: npci_top3_market_share_verified
+      - name: phonepe_pulse_district
+
+  # Machine learning model outputs (churn + segmentation). Physically
+  # stored in the same RAW schema as the app data — "raw_ml" is a
+  # logical grouping only, not a separate schema.
+  - name: raw_ml
+    database: PAYFLOW
+    schema: RAW
+    tables:
+      - name: churn_scores
+      - name: user_segments

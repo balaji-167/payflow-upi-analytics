@@ -1,0 +1,49 @@
+-- PayFlow: load the app CSVs into RAW.
+-- Run snowflake/01 and 02 plus payflow_dbt/ml_tables_setup.sql first,
+-- then upload the CSVs to the stage via
+-- Snowsight (Data > Add Data > Load files into a stage), then run this.
+--
+-- Run LIST first to confirm filenames. Snowsight uploads do not
+-- auto-compress the way the SnowSQL PUT command does, so files land
+-- without a .gz suffix.
+
+LIST @PAYFLOW.RAW.PAYFLOW_STAGE;
+
+COPY INTO PAYFLOW.RAW.USERS
+  FROM @PAYFLOW.RAW.PAYFLOW_STAGE/payflow_users.csv
+  FILE_FORMAT = (FORMAT_NAME = PAYFLOW.RAW.CSV_STANDARD)
+  ON_ERROR = 'ABORT_STATEMENT';
+
+COPY INTO PAYFLOW.RAW.AB_EXPERIMENT
+  FROM @PAYFLOW.RAW.PAYFLOW_STAGE/payflow_ab_experiment.csv
+  FILE_FORMAT = (FORMAT_NAME = PAYFLOW.RAW.CSV_STANDARD)
+  ON_ERROR = 'ABORT_STATEMENT';
+
+-- These two are large, 2M and 500K rows. Expect a longer upload.
+COPY INTO PAYFLOW.RAW.TRANSACTIONS
+  FROM @PAYFLOW.RAW.PAYFLOW_STAGE/payflow_transactions.csv
+  FILE_FORMAT = (FORMAT_NAME = PAYFLOW.RAW.CSV_STANDARD)
+  ON_ERROR = 'ABORT_STATEMENT';
+
+COPY INTO PAYFLOW.RAW.SESSIONS
+  FROM @PAYFLOW.RAW.PAYFLOW_STAGE/payflow_sessions.csv
+  FILE_FORMAT = (FORMAT_NAME = PAYFLOW.RAW.CSV_STANDARD)
+  ON_ERROR = 'ABORT_STATEMENT';
+
+COPY INTO PAYFLOW.RAW.CHURN_SCORES
+  FROM @PAYFLOW.RAW.PAYFLOW_STAGE/payflow_churn_scores.csv
+  FILE_FORMAT = (FORMAT_NAME = PAYFLOW.RAW.CSV_STANDARD)
+  ON_ERROR = 'ABORT_STATEMENT';
+
+COPY INTO PAYFLOW.RAW.USER_SEGMENTS
+  FROM @PAYFLOW.RAW.PAYFLOW_STAGE/payflow_user_segments.csv
+  FILE_FORMAT = (FORMAT_NAME = PAYFLOW.RAW.CSV_STANDARD)
+  ON_ERROR = 'ABORT_STATEMENT';
+
+-- Row counts. Expect: 50,000 | 20,000 | 2,000,000 | 500,000 | 44,294 | 44,294
+SELECT 'users' AS table_name, COUNT(*) AS row_count FROM PAYFLOW.RAW.USERS
+UNION ALL SELECT 'ab_experiment',  COUNT(*) FROM PAYFLOW.RAW.AB_EXPERIMENT
+UNION ALL SELECT 'transactions',   COUNT(*) FROM PAYFLOW.RAW.TRANSACTIONS
+UNION ALL SELECT 'sessions',       COUNT(*) FROM PAYFLOW.RAW.SESSIONS
+UNION ALL SELECT 'churn_scores',   COUNT(*) FROM PAYFLOW.RAW.CHURN_SCORES
+UNION ALL SELECT 'user_segments',  COUNT(*) FROM PAYFLOW.RAW.USER_SEGMENTS;

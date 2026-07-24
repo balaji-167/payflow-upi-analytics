@@ -1,0 +1,1001 @@
+user_id,signup_date,state,city,city_tier,age_band,gender,device_os,acquisition_channel,primary_bank,kyc_status,activity_weight
+PF-U000001,2025-08-31,Telangana,Hyderabad,Metro,45-54,Male,iOS,Organic,ICICI Bank,Pending,0.364
+PF-U000002,2025-02-09,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,iOS,Social_Media,ICICI Bank,Verified,0.895
+PF-U000003,2025-10-17,Odisha,Bhubaneswar,Tier2/3,25-34,Female,Android,Paid_Ads,Punjab National Bank,Verified,1.395
+PF-U000004,2025-07-19,Karnataka,Bengaluru,Metro,25-34,Male,Android,Bank_Partnership,Punjab National Bank,Verified,2.577
+PF-U000005,2024-05-15,Uttar Pradesh,Lucknow,Tier2/3,35-44,Female,Android,Referral,Punjab National Bank,Pending,0.25
+PF-U000006,2025-12-19,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Social_Media,Canara Bank,Verified,0.393
+PF-U000007,2025-08-24,Madhya Pradesh,Indore,Tier2/3,18-24,Male,iOS,Bank_Partnership,Punjab National Bank,Verified,1.374
+PF-U000008,2025-09-07,Karnataka,Bengaluru,Metro,18-24,Female,iOS,Referral,ICICI Bank,Verified,1.165
+PF-U000009,2024-06-17,Telangana,Hyderabad,Metro,25-34,Male,Android,Organic,Bank of Baroda,Verified,1.169
+PF-U000010,2025-02-17,Karnataka,Bengaluru,Metro,18-24,Male,Android,Organic,Union Bank of India,Verified,0.602
+PF-U000011,2024-12-25,Tamil Nadu,Chennai,Metro,45-54,Female,Android,Bank_Partnership,Axis Bank,Verified,0.363
+PF-U000012,2025-11-23,Assam,Guwahati,Tier2/3,35-44,Male,iOS,Organic,HDFC Bank,Verified,2.035
+PF-U000013,2025-06-17,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,ICICI Bank,Verified,1.064
+PF-U000014,2025-09-27,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Organic,Bank of Baroda,Verified,1.699
+PF-U000015,2025-02-12,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Bank_Partnership,Punjab National Bank,Verified,0.647
+PF-U000016,2024-09-10,Other,Other City,Tier2/3,25-34,Male,Android,Bank_Partnership,Bank of Baroda,Verified,0.77
+PF-U000017,2025-04-24,Telangana,Hyderabad,Metro,25-34,Female,Android,Bank_Partnership,SBI,Verified,0.803
+PF-U000018,2024-04-12,Andhra Pradesh,Vijayawada,Tier2/3,55+,Male,iOS,Organic,ICICI Bank,Verified,0.409
+PF-U000019,2025-09-30,Uttarakhand,Dehradun,Tier2/3,18-24,Male,Android,Organic,Union Bank of India,Verified,1.123
+PF-U000020,2025-06-10,Maharashtra,Mumbai,Metro,35-44,Male,Android,Paid_Ads,SBI,Verified,0.642
+PF-U000021,2025-08-22,Maharashtra,Mumbai,Metro,25-34,Male,Android,Organic,Axis Bank,Pending,0.24
+PF-U000022,2024-12-14,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Bank_Partnership,Punjab National Bank,Verified,2.882
+PF-U000023,2025-12-16,Tamil Nadu,Chennai,Metro,18-24,Male,iOS,Organic,SBI,Verified,0.777
+PF-U000024,2025-11-05,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,Axis Bank,Verified,2.125
+PF-U000025,2025-09-03,Gujarat,Ahmedabad,Tier2/3,18-24,Female,Android,Organic,Punjab National Bank,Verified,0.598
+PF-U000026,2024-08-15,Karnataka,Bengaluru,Metro,35-44,Male,Android,Bank_Partnership,Bank of Baroda,Verified,1.129
+PF-U000027,2025-02-28,Bihar,Patna,Tier2/3,35-44,Female,iOS,Bank_Partnership,HDFC Bank,Verified,3.287
+PF-U000028,2024-03-19,Uttarakhand,Dehradun,Tier2/3,25-34,Male,iOS,Bank_Partnership,Bank of Baroda,Verified,2.284
+PF-U000029,2024-07-11,West Bengal,Kolkata,Tier2/3,18-24,Female,iOS,Organic,HDFC Bank,Verified,1.185
+PF-U000030,2025-07-10,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Bank_Partnership,ICICI Bank,Verified,0.126
+PF-U000031,2025-08-15,Delhi,New Delhi,Metro,25-34,Male,Android,Organic,SBI,Verified,0.639
+PF-U000032,2025-12-14,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,HDFC Bank,Verified,2.197
+PF-U000033,2024-11-24,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Paid_Ads,HDFC Bank,Verified,4.114
+PF-U000034,2024-12-25,Uttar Pradesh,Lucknow,Tier2/3,45-54,Female,Android,Paid_Ads,SBI,Verified,0.88
+PF-U000035,2025-03-01,Kerala,Kochi,Tier2/3,18-24,Male,iOS,Social_Media,SBI,Verified,3.396
+PF-U000036,2024-08-10,Bihar,Patna,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,0.98
+PF-U000037,2024-06-19,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,Axis Bank,Verified,0.991
+PF-U000038,2025-03-05,Gujarat,Ahmedabad,Tier2/3,25-34,Female,Android,Bank_Partnership,Bank of Baroda,Verified,1.848
+PF-U000039,2024-09-10,Madhya Pradesh,Indore,Tier2/3,45-54,Male,iOS,Organic,ICICI Bank,Pending,0.558
+PF-U000040,2025-07-03,Maharashtra,Mumbai,Metro,18-24,Male,iOS,Organic,Kotak Mahindra Bank,Verified,3.231
+PF-U000041,2025-02-08,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,HDFC Bank,Verified,0.637
+PF-U000042,2025-10-03,Chhattisgarh,Raipur,Tier2/3,18-24,Female,Android,Social_Media,SBI,Pending,0.175
+PF-U000043,2025-07-20,Bihar,Patna,Tier2/3,18-24,Male,Android,Referral,Kotak Mahindra Bank,Verified,0.139
+PF-U000044,2024-11-14,Karnataka,Bengaluru,Metro,18-24,Male,Android,Referral,Axis Bank,Verified,1.769
+PF-U000045,2025-10-03,Uttar Pradesh,Lucknow,Tier2/3,35-44,Female,Android,Social_Media,SBI,Verified,0.601
+PF-U000046,2025-09-17,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Paid_Ads,Union Bank of India,Verified,0.9
+PF-U000047,2025-01-06,Karnataka,Bengaluru,Metro,18-24,Male,Android,Social_Media,Kotak Mahindra Bank,Verified,1.198
+PF-U000048,2024-10-27,Odisha,Bhubaneswar,Tier2/3,35-44,Female,Android,Referral,SBI,Verified,0.64
+PF-U000049,2025-07-10,Odisha,Bhubaneswar,Tier2/3,45-54,Female,iOS,Organic,SBI,Pending,0.356
+PF-U000050,2024-06-28,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,1.338
+PF-U000051,2024-08-19,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Organic,Union Bank of India,Verified,0.573
+PF-U000052,2024-01-22,Maharashtra,Mumbai,Metro,18-24,Male,Android,Bank_Partnership,SBI,Verified,0.56
+PF-U000053,2025-09-08,Maharashtra,Mumbai,Metro,35-44,Male,Android,Paid_Ads,Axis Bank,Verified,1.112
+PF-U000054,2025-06-30,Haryana,Gurugram,Tier2/3,25-34,Male,iOS,Referral,SBI,Verified,0.994
+PF-U000055,2025-07-23,West Bengal,Kolkata,Tier2/3,35-44,Male,iOS,Referral,Union Bank of India,Verified,0.382
+PF-U000056,2025-09-04,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Organic,SBI,Verified,0.979
+PF-U000057,2025-02-23,Odisha,Bhubaneswar,Tier2/3,45-54,Male,iOS,Paid_Ads,HDFC Bank,Verified,1.911
+PF-U000058,2025-05-03,Maharashtra,Mumbai,Metro,45-54,Female,Android,Paid_Ads,Kotak Mahindra Bank,Verified,0.298
+PF-U000059,2024-06-28,Telangana,Hyderabad,Metro,25-34,Male,Android,Organic,ICICI Bank,Verified,6.141
+PF-U000060,2024-06-04,Delhi,New Delhi,Metro,18-24,Male,Android,Referral,SBI,Verified,0.307
+PF-U000061,2025-07-02,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Organic,Axis Bank,Verified,1.656
+PF-U000062,2025-03-02,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Organic,Canara Bank,Verified,0.376
+PF-U000063,2025-05-01,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Social_Media,HDFC Bank,Verified,1.157
+PF-U000064,2025-08-26,Karnataka,Bengaluru,Metro,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.825
+PF-U000065,2025-06-12,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Bank_Partnership,HDFC Bank,Verified,1.71
+PF-U000066,2025-04-24,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Organic,Kotak Mahindra Bank,Verified,2.615
+PF-U000067,2025-04-27,West Bengal,Kolkata,Tier2/3,18-24,Female,Android,Paid_Ads,ICICI Bank,Verified,0.967
+PF-U000068,2024-11-08,Madhya Pradesh,Indore,Tier2/3,35-44,Female,Android,Paid_Ads,Axis Bank,Verified,1.674
+PF-U000069,2024-03-01,Karnataka,Bengaluru,Metro,25-34,Female,iOS,Paid_Ads,Punjab National Bank,Verified,1.578
+PF-U000070,2025-02-08,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,HDFC Bank,Pending,0.123
+PF-U000071,2024-08-31,Karnataka,Bengaluru,Metro,25-34,Male,Android,Social_Media,ICICI Bank,Verified,0.449
+PF-U000072,2025-01-20,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Referral,HDFC Bank,Verified,0.177
+PF-U000073,2025-10-14,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Organic,Axis Bank,Verified,1.669
+PF-U000074,2024-09-15,Maharashtra,Mumbai,Metro,35-44,Male,iOS,Paid_Ads,Punjab National Bank,Verified,0.457
+PF-U000075,2024-04-05,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Organic,SBI,Verified,1.952
+PF-U000076,2024-10-22,Chhattisgarh,Raipur,Tier2/3,25-34,Female,Android,Paid_Ads,HDFC Bank,Pending,0.592
+PF-U000077,2024-10-31,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Organic,ICICI Bank,Verified,1.121
+PF-U000078,2025-06-28,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,1.636
+PF-U000079,2025-04-26,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Referral,Kotak Mahindra Bank,Verified,6.465
+PF-U000080,2025-09-06,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,SBI,Verified,0.499
+PF-U000081,2025-06-29,Delhi,New Delhi,Metro,25-34,Female,Android,Organic,SBI,Verified,1.345
+PF-U000082,2025-01-19,West Bengal,Kolkata,Tier2/3,45-54,Male,Android,Referral,HDFC Bank,Verified,0.674
+PF-U000083,2025-09-23,Karnataka,Bengaluru,Metro,55+,Male,Android,Referral,Kotak Mahindra Bank,Verified,0.911
+PF-U000084,2024-07-22,Bihar,Patna,Tier2/3,25-34,Female,Android,Paid_Ads,Punjab National Bank,Verified,2.402
+PF-U000085,2024-02-18,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Paid_Ads,Axis Bank,Pending,1.843
+PF-U000086,2024-05-10,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Paid_Ads,Union Bank of India,Verified,1.15
+PF-U000087,2025-08-02,Other,Other City,Tier2/3,18-24,Male,Android,Social_Media,SBI,Verified,0.813
+PF-U000088,2025-02-25,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Organic,HDFC Bank,Verified,0.375
+PF-U000089,2024-07-17,Telangana,Hyderabad,Metro,35-44,Male,Android,Paid_Ads,HDFC Bank,Verified,2.353
+PF-U000090,2025-03-22,Karnataka,Bengaluru,Metro,35-44,Female,Android,Referral,Union Bank of India,Pending,0.208
+PF-U000091,2024-07-09,Uttar Pradesh,Lucknow,Tier2/3,45-54,Male,Android,Referral,ICICI Bank,Verified,0.473
+PF-U000092,2025-07-18,Maharashtra,Mumbai,Metro,55+,Male,Android,Organic,HDFC Bank,Verified,0.934
+PF-U000093,2025-02-14,Chhattisgarh,Raipur,Tier2/3,25-34,Male,iOS,Paid_Ads,SBI,Verified,0.868
+PF-U000094,2025-01-01,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Organic,ICICI Bank,Verified,0.78
+PF-U000095,2024-11-06,West Bengal,Kolkata,Tier2/3,45-54,Male,Android,Paid_Ads,Axis Bank,Verified,2.341
+PF-U000096,2025-06-09,Karnataka,Bengaluru,Metro,45-54,Male,iOS,Organic,Bank of Baroda,Verified,1.284
+PF-U000097,2024-12-19,Madhya Pradesh,Indore,Tier2/3,25-34,Male,iOS,Organic,Canara Bank,Verified,1.42
+PF-U000098,2024-05-08,Odisha,Bhubaneswar,Tier2/3,25-34,Male,iOS,Organic,SBI,Verified,0.821
+PF-U000099,2024-06-07,Maharashtra,Mumbai,Metro,45-54,Male,Android,Bank_Partnership,SBI,Verified,0.892
+PF-U000100,2025-12-11,Gujarat,Ahmedabad,Tier2/3,45-54,Male,Android,Referral,ICICI Bank,Verified,1.029
+PF-U000101,2025-11-13,Madhya Pradesh,Indore,Tier2/3,45-54,Male,Android,Paid_Ads,Union Bank of India,Verified,2.019
+PF-U000102,2025-07-20,Odisha,Bhubaneswar,Tier2/3,25-34,Male,iOS,Organic,Kotak Mahindra Bank,Verified,0.304
+PF-U000103,2024-10-10,Maharashtra,Mumbai,Metro,25-34,Male,Android,Referral,HDFC Bank,Verified,1.297
+PF-U000104,2025-12-15,West Bengal,Kolkata,Tier2/3,35-44,Male,Android,Organic,Canara Bank,Pending,0.262
+PF-U000105,2025-09-03,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Paid_Ads,SBI,Verified,3.633
+PF-U000106,2025-07-30,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,iOS,Social_Media,SBI,Pending,0.216
+PF-U000107,2025-02-16,Rajasthan,Jaipur,Tier2/3,25-34,Female,iOS,Paid_Ads,Axis Bank,Verified,5.131
+PF-U000108,2024-10-15,Bihar,Patna,Tier2/3,25-34,Male,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,3.339
+PF-U000109,2024-05-17,Telangana,Hyderabad,Metro,25-34,Male,Android,Organic,Union Bank of India,Verified,0.848
+PF-U000110,2025-11-10,Rajasthan,Jaipur,Tier2/3,18-24,Male,Android,Paid_Ads,HDFC Bank,Verified,0.52
+PF-U000111,2025-02-21,Bihar,Patna,Tier2/3,35-44,Male,Android,Organic,ICICI Bank,Verified,1.158
+PF-U000112,2024-08-21,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,SBI,Verified,0.963
+PF-U000113,2024-11-09,Gujarat,Ahmedabad,Tier2/3,18-24,Female,Android,Social_Media,SBI,Verified,2.475
+PF-U000114,2025-05-09,Kerala,Kochi,Tier2/3,25-34,Male,Android,Social_Media,SBI,Verified,2.385
+PF-U000115,2024-07-31,Bihar,Patna,Tier2/3,25-34,Male,Android,Bank_Partnership,Union Bank of India,Verified,1.577
+PF-U000116,2025-10-16,Rajasthan,Jaipur,Tier2/3,25-34,Female,iOS,Referral,SBI,Verified,1.715
+PF-U000117,2025-08-23,Bihar,Patna,Tier2/3,25-34,Female,Android,Referral,HDFC Bank,Verified,0.357
+PF-U000118,2025-07-31,Maharashtra,Mumbai,Metro,55+,Female,Android,Paid_Ads,ICICI Bank,Verified,2.326
+PF-U000119,2025-02-05,Rajasthan,Jaipur,Tier2/3,25-34,Female,Android,Bank_Partnership,SBI,Verified,2.797
+PF-U000120,2025-06-07,Maharashtra,Mumbai,Metro,18-24,Male,Android,Paid_Ads,Union Bank of India,Verified,1.297
+PF-U000121,2025-05-12,Gujarat,Ahmedabad,Tier2/3,25-34,Female,Android,Organic,Punjab National Bank,Verified,1.614
+PF-U000122,2025-06-21,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,ICICI Bank,Verified,1.103
+PF-U000123,2024-05-05,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Female,Android,Paid_Ads,SBI,Verified,1.086
+PF-U000124,2025-01-25,Assam,Guwahati,Tier2/3,45-54,Male,Android,Referral,Bank of Baroda,Verified,0.784
+PF-U000125,2024-03-16,Bihar,Patna,Tier2/3,25-34,Female,Android,Organic,SBI,Pending,0.364
+PF-U000126,2025-03-17,Delhi,New Delhi,Metro,35-44,Female,Android,Referral,HDFC Bank,Verified,1.432
+PF-U000127,2024-11-27,Chhattisgarh,Raipur,Tier2/3,45-54,Female,iOS,Paid_Ads,HDFC Bank,Verified,2.09
+PF-U000128,2024-07-02,Tamil Nadu,Chennai,Metro,55+,Male,iOS,Referral,Punjab National Bank,Verified,1.222
+PF-U000129,2024-05-24,Assam,Guwahati,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,0.794
+PF-U000130,2025-05-15,Assam,Guwahati,Tier2/3,45-54,Male,Android,Referral,Canara Bank,Verified,1.103
+PF-U000131,2024-07-25,Karnataka,Bengaluru,Metro,18-24,Male,Android,Organic,ICICI Bank,Verified,1.145
+PF-U000132,2025-11-22,Odisha,Bhubaneswar,Tier2/3,25-34,Female,Android,Paid_Ads,ICICI Bank,Verified,0.873
+PF-U000133,2025-05-11,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Organic,SBI,Verified,1.67
+PF-U000134,2024-12-09,Delhi,New Delhi,Metro,35-44,Male,Android,Organic,Kotak Mahindra Bank,Verified,2.57
+PF-U000135,2025-05-17,Gujarat,Ahmedabad,Tier2/3,35-44,Male,Android,Paid_Ads,ICICI Bank,Verified,0.636
+PF-U000136,2024-02-19,Bihar,Patna,Tier2/3,45-54,Female,Android,Paid_Ads,ICICI Bank,Verified,2.003
+PF-U000137,2025-12-10,Tamil Nadu,Chennai,Metro,35-44,Female,Android,Organic,SBI,Verified,1.327
+PF-U000138,2025-03-10,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,iOS,Referral,Axis Bank,Verified,1.421
+PF-U000139,2025-09-05,West Bengal,Kolkata,Tier2/3,35-44,Male,iOS,Organic,Axis Bank,Verified,2.514
+PF-U000140,2024-05-03,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Referral,Kotak Mahindra Bank,Verified,1.611
+PF-U000141,2025-03-13,Maharashtra,Mumbai,Metro,25-34,Female,iOS,Referral,Bank of Baroda,Verified,0.515
+PF-U000142,2025-03-15,Delhi,New Delhi,Metro,45-54,Female,Android,Referral,Canara Bank,Verified,1.036
+PF-U000143,2025-11-29,Uttar Pradesh,Lucknow,Tier2/3,35-44,Female,Android,Organic,HDFC Bank,Verified,1.037
+PF-U000144,2025-05-05,Telangana,Hyderabad,Metro,25-34,Male,Android,Social_Media,SBI,Verified,0.859
+PF-U000145,2025-03-04,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Paid_Ads,SBI,Verified,0.943
+PF-U000146,2024-10-11,Telangana,Hyderabad,Metro,18-24,Male,Android,Referral,Kotak Mahindra Bank,Verified,0.659
+PF-U000147,2024-11-28,Gujarat,Ahmedabad,Tier2/3,35-44,Male,iOS,Bank_Partnership,SBI,Verified,3.925
+PF-U000148,2025-04-03,Chhattisgarh,Raipur,Tier2/3,18-24,Female,iOS,Organic,ICICI Bank,Verified,1.909
+PF-U000149,2025-02-09,Karnataka,Bengaluru,Metro,45-54,Female,iOS,Organic,Canara Bank,Verified,1.172
+PF-U000150,2024-02-17,West Bengal,Kolkata,Tier2/3,25-34,Male,iOS,Referral,Kotak Mahindra Bank,Verified,1.198
+PF-U000151,2025-09-29,Karnataka,Bengaluru,Metro,18-24,Male,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,0.776
+PF-U000152,2025-11-06,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,iOS,Paid_Ads,ICICI Bank,Pending,0.808
+PF-U000153,2024-06-28,Telangana,Hyderabad,Metro,25-34,Female,Android,Organic,ICICI Bank,Verified,1.322
+PF-U000154,2025-04-24,Delhi,New Delhi,Metro,25-34,Male,Android,Referral,Canara Bank,Verified,0.573
+PF-U000155,2024-05-29,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Paid_Ads,Axis Bank,Verified,1.013
+PF-U000156,2025-07-04,Delhi,New Delhi,Metro,25-34,Female,Android,Bank_Partnership,SBI,Verified,0.833
+PF-U000157,2024-10-22,Karnataka,Bengaluru,Metro,25-34,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,2.031
+PF-U000158,2025-06-26,Chhattisgarh,Raipur,Tier2/3,35-44,Female,iOS,Referral,SBI,Verified,4.106
+PF-U000159,2025-08-05,Bihar,Patna,Tier2/3,18-24,Male,iOS,Organic,ICICI Bank,Verified,2.033
+PF-U000160,2025-08-28,Karnataka,Bengaluru,Metro,55+,Female,iOS,Referral,SBI,Verified,1.074
+PF-U000161,2024-05-28,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,SBI,Verified,0.366
+PF-U000162,2025-11-17,Chhattisgarh,Raipur,Tier2/3,35-44,Male,iOS,Organic,HDFC Bank,Verified,0.525
+PF-U000163,2024-09-13,Madhya Pradesh,Indore,Tier2/3,18-24,Male,Android,Referral,Axis Bank,Verified,2.029
+PF-U000164,2024-03-10,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Paid_Ads,HDFC Bank,Pending,0.749
+PF-U000165,2025-04-24,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Social_Media,SBI,Verified,0.353
+PF-U000166,2024-12-25,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Bank of Baroda,Verified,0.26
+PF-U000167,2025-10-01,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,Bank of Baroda,Verified,0.501
+PF-U000168,2025-09-19,Karnataka,Bengaluru,Metro,45-54,Female,iOS,Paid_Ads,Bank of Baroda,Verified,1.493
+PF-U000169,2024-11-17,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Referral,ICICI Bank,Verified,0.564
+PF-U000170,2025-12-07,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Bank_Partnership,SBI,Verified,2.432
+PF-U000171,2024-10-29,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Referral,SBI,Verified,1.54
+PF-U000172,2025-03-31,Madhya Pradesh,Indore,Tier2/3,25-34,Female,iOS,Bank_Partnership,ICICI Bank,Pending,0.217
+PF-U000173,2024-10-03,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Social_Media,HDFC Bank,Pending,0.104
+PF-U000174,2025-11-28,Rajasthan,Jaipur,Tier2/3,25-34,Female,Android,Organic,Bank of Baroda,Verified,0.855
+PF-U000175,2024-07-20,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,HDFC Bank,Verified,3.309
+PF-U000176,2024-03-20,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,Union Bank of India,Verified,0.1
+PF-U000177,2025-02-07,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,Kotak Mahindra Bank,Verified,0.854
+PF-U000178,2025-12-28,Chhattisgarh,Raipur,Tier2/3,18-24,Female,iOS,Referral,HDFC Bank,Pending,0.146
+PF-U000179,2025-11-04,Chhattisgarh,Raipur,Tier2/3,45-54,Female,Android,Referral,Canara Bank,Verified,1.538
+PF-U000180,2025-08-17,Karnataka,Bengaluru,Metro,35-44,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.803
+PF-U000181,2025-11-04,Karnataka,Bengaluru,Metro,18-24,Female,iOS,Social_Media,Punjab National Bank,Verified,1.127
+PF-U000182,2025-11-05,Karnataka,Bengaluru,Metro,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.643
+PF-U000183,2025-04-02,Karnataka,Bengaluru,Metro,35-44,Male,Android,Bank_Partnership,ICICI Bank,Verified,1.938
+PF-U000184,2024-11-16,Karnataka,Bengaluru,Metro,25-34,Female,Android,Paid_Ads,Punjab National Bank,Verified,1.057
+PF-U000185,2025-08-30,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Paid_Ads,HDFC Bank,Verified,1.158
+PF-U000186,2025-06-28,Karnataka,Bengaluru,Metro,18-24,Male,Android,Paid_Ads,SBI,Verified,1.532
+PF-U000187,2024-12-27,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,SBI,Verified,1.287
+PF-U000188,2024-05-15,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Female,iOS,Social_Media,SBI,Verified,0.638
+PF-U000189,2025-08-16,Bihar,Patna,Tier2/3,35-44,Female,Android,Paid_Ads,SBI,Verified,0.442
+PF-U000190,2024-10-08,Andhra Pradesh,Vijayawada,Tier2/3,55+,Male,Android,Referral,HDFC Bank,Verified,0.361
+PF-U000191,2025-11-28,Rajasthan,Jaipur,Tier2/3,25-34,Male,iOS,Organic,SBI,Verified,1.352
+PF-U000192,2024-09-21,Maharashtra,Mumbai,Metro,18-24,Female,iOS,Social_Media,ICICI Bank,Verified,0.889
+PF-U000193,2024-06-12,Maharashtra,Mumbai,Metro,18-24,Female,Android,Organic,SBI,Verified,2.059
+PF-U000194,2025-10-02,Rajasthan,Jaipur,Tier2/3,25-34,Male,iOS,Bank_Partnership,Axis Bank,Verified,1.63
+PF-U000195,2024-07-10,Maharashtra,Mumbai,Metro,25-34,Female,iOS,Referral,Canara Bank,Verified,0.572
+PF-U000196,2024-08-02,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Paid_Ads,Kotak Mahindra Bank,Verified,1.276
+PF-U000197,2025-05-22,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Paid_Ads,ICICI Bank,Verified,1.886
+PF-U000198,2025-10-26,Bihar,Patna,Tier2/3,45-54,Male,Android,Organic,ICICI Bank,Verified,1.256
+PF-U000199,2024-08-16,Uttar Pradesh,Lucknow,Tier2/3,45-54,Male,Android,Social_Media,Kotak Mahindra Bank,Verified,1.325
+PF-U000200,2024-11-12,Gujarat,Ahmedabad,Tier2/3,25-34,Male,Android,Organic,Axis Bank,Verified,2.149
+PF-U000201,2025-09-02,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,0.345
+PF-U000202,2025-12-17,Tamil Nadu,Chennai,Metro,18-24,Male,Android,Bank_Partnership,HDFC Bank,Verified,1.173
+PF-U000203,2025-03-22,Maharashtra,Mumbai,Metro,18-24,Female,iOS,Referral,HDFC Bank,Verified,0.652
+PF-U000204,2024-07-02,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Referral,ICICI Bank,Verified,1.092
+PF-U000205,2024-02-04,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Organic,Union Bank of India,Verified,1.757
+PF-U000206,2024-09-12,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Organic,Punjab National Bank,Verified,0.991
+PF-U000207,2024-06-20,Delhi,New Delhi,Metro,35-44,Male,Android,Organic,SBI,Verified,1.296
+PF-U000208,2025-07-07,Delhi,New Delhi,Metro,18-24,Male,Android,Organic,SBI,Verified,2.25
+PF-U000209,2024-06-11,Maharashtra,Mumbai,Metro,25-34,Male,iOS,Organic,ICICI Bank,Verified,2.242
+PF-U000210,2025-03-25,Chhattisgarh,Raipur,Tier2/3,25-34,Female,Android,Organic,Bank of Baroda,Verified,1.636
+PF-U000211,2025-07-17,Bihar,Patna,Tier2/3,25-34,Male,Android,Organic,Punjab National Bank,Verified,1.061
+PF-U000212,2025-05-11,Other,Other City,Tier2/3,25-34,Male,iOS,Organic,ICICI Bank,Verified,1.698
+PF-U000213,2024-08-19,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Organic,ICICI Bank,Verified,0.68
+PF-U000214,2025-09-17,West Bengal,Kolkata,Tier2/3,25-34,Male,iOS,Paid_Ads,HDFC Bank,Verified,0.87
+PF-U000215,2025-07-29,West Bengal,Kolkata,Tier2/3,35-44,Male,Android,Organic,Bank of Baroda,Verified,0.845
+PF-U000216,2025-08-11,Odisha,Bhubaneswar,Tier2/3,35-44,Male,Android,Referral,ICICI Bank,Verified,0.609
+PF-U000217,2024-06-20,Tamil Nadu,Chennai,Metro,25-34,Female,Android,Organic,HDFC Bank,Verified,0.968
+PF-U000218,2024-06-13,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Organic,Canara Bank,Verified,1.177
+PF-U000219,2025-11-23,Odisha,Bhubaneswar,Tier2/3,18-24,Male,iOS,Paid_Ads,SBI,Verified,1.087
+PF-U000220,2025-01-13,Telangana,Hyderabad,Metro,18-24,Male,iOS,Organic,HDFC Bank,Verified,0.564
+PF-U000221,2024-11-06,Karnataka,Bengaluru,Metro,45-54,Male,Android,Referral,ICICI Bank,Pending,0.248
+PF-U000222,2025-03-14,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Paid_Ads,ICICI Bank,Verified,2.855
+PF-U000223,2025-06-28,Delhi,New Delhi,Metro,45-54,Female,Android,Referral,SBI,Verified,1.368
+PF-U000224,2025-12-08,Maharashtra,Mumbai,Metro,35-44,Male,Android,Social_Media,HDFC Bank,Verified,1.341
+PF-U000225,2024-10-26,Bihar,Patna,Tier2/3,18-24,Other,iOS,Organic,Punjab National Bank,Verified,3.953
+PF-U000226,2025-11-22,Karnataka,Bengaluru,Metro,55+,Female,Android,Referral,SBI,Pending,0.191
+PF-U000227,2024-02-22,Bihar,Patna,Tier2/3,35-44,Male,Android,Referral,ICICI Bank,Pending,1.644
+PF-U000228,2025-04-25,West Bengal,Kolkata,Tier2/3,45-54,Male,Android,Referral,Axis Bank,Verified,0.8
+PF-U000229,2025-06-11,Odisha,Bhubaneswar,Tier2/3,45-54,Male,Android,Organic,Axis Bank,Verified,0.878
+PF-U000230,2024-05-27,Karnataka,Bengaluru,Metro,25-34,Female,iOS,Paid_Ads,Union Bank of India,Verified,0.501
+PF-U000231,2024-06-28,Madhya Pradesh,Indore,Tier2/3,45-54,Female,Android,Bank_Partnership,Axis Bank,Verified,1.806
+PF-U000232,2025-01-27,Bihar,Patna,Tier2/3,25-34,Male,Android,Social_Media,SBI,Verified,0.409
+PF-U000233,2025-12-14,Chhattisgarh,Raipur,Tier2/3,35-44,Male,Android,Paid_Ads,SBI,Verified,0.766
+PF-U000234,2025-05-20,Delhi,New Delhi,Metro,35-44,Male,Android,Organic,ICICI Bank,Verified,0.535
+PF-U000235,2025-11-26,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,SBI,Verified,0.553
+PF-U000236,2025-09-17,Maharashtra,Mumbai,Metro,55+,Female,Android,Referral,HDFC Bank,Verified,2.204
+PF-U000237,2025-02-28,Telangana,Hyderabad,Metro,25-34,Male,iOS,Organic,Punjab National Bank,Verified,0.657
+PF-U000238,2025-09-06,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Referral,Punjab National Bank,Verified,0.322
+PF-U000239,2024-02-11,Maharashtra,Mumbai,Metro,25-34,Male,Android,Social_Media,SBI,Pending,0.32
+PF-U000240,2024-05-30,Odisha,Bhubaneswar,Tier2/3,55+,Female,Android,Referral,Bank of Baroda,Pending,0.099
+PF-U000241,2025-10-01,Andhra Pradesh,Vijayawada,Tier2/3,45-54,Female,iOS,Organic,SBI,Verified,0.654
+PF-U000242,2025-09-13,Rajasthan,Jaipur,Tier2/3,45-54,Male,Android,Referral,HDFC Bank,Verified,0.455
+PF-U000243,2024-09-14,Telangana,Hyderabad,Metro,35-44,Female,iOS,Paid_Ads,SBI,Verified,2.865
+PF-U000244,2025-04-09,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,HDFC Bank,Verified,1.653
+PF-U000245,2025-05-26,Delhi,New Delhi,Metro,25-34,Male,iOS,Referral,SBI,Verified,0.433
+PF-U000246,2025-10-22,Haryana,Gurugram,Tier2/3,35-44,Female,iOS,Social_Media,Axis Bank,Verified,0.244
+PF-U000247,2025-05-24,Bihar,Patna,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,0.814
+PF-U000248,2025-01-23,Telangana,Hyderabad,Metro,18-24,Female,Android,Referral,Union Bank of India,Verified,0.515
+PF-U000249,2024-12-28,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Referral,Canara Bank,Verified,0.634
+PF-U000250,2025-02-01,Maharashtra,Mumbai,Metro,18-24,Male,Android,Bank_Partnership,Axis Bank,Verified,0.755
+PF-U000251,2025-06-22,Other,Other City,Tier2/3,35-44,Male,Android,Referral,HDFC Bank,Verified,1.113
+PF-U000252,2025-10-22,Delhi,New Delhi,Metro,18-24,Male,Android,Bank_Partnership,Punjab National Bank,Verified,0.34
+PF-U000253,2025-02-19,Maharashtra,Mumbai,Metro,18-24,Male,iOS,Bank_Partnership,SBI,Verified,0.524
+PF-U000254,2024-09-26,Uttar Pradesh,Lucknow,Tier2/3,35-44,Female,Android,Paid_Ads,Punjab National Bank,Verified,0.793
+PF-U000255,2024-09-18,West Bengal,Kolkata,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,2.851
+PF-U000256,2025-08-15,Delhi,New Delhi,Metro,25-34,Male,Android,Referral,SBI,Verified,1.225
+PF-U000257,2025-09-24,Bihar,Patna,Tier2/3,25-34,Male,iOS,Bank_Partnership,ICICI Bank,Verified,0.682
+PF-U000258,2024-05-26,Odisha,Bhubaneswar,Tier2/3,35-44,Male,iOS,Social_Media,Axis Bank,Verified,0.324
+PF-U000259,2024-04-15,Haryana,Gurugram,Tier2/3,25-34,Male,iOS,Social_Media,HDFC Bank,Verified,1.345
+PF-U000260,2025-05-19,Tamil Nadu,Chennai,Metro,18-24,Female,Android,Bank_Partnership,SBI,Verified,1.82
+PF-U000261,2024-07-04,Maharashtra,Mumbai,Metro,18-24,Female,Android,Paid_Ads,SBI,Pending,0.414
+PF-U000262,2025-09-28,Uttarakhand,Dehradun,Tier2/3,35-44,Male,Android,Organic,HDFC Bank,Verified,1.734
+PF-U000263,2024-11-12,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,ICICI Bank,Verified,0.292
+PF-U000264,2024-07-02,Tamil Nadu,Chennai,Metro,18-24,Male,iOS,Paid_Ads,HDFC Bank,Verified,1.387
+PF-U000265,2025-11-20,Maharashtra,Mumbai,Metro,55+,Male,Android,Bank_Partnership,Union Bank of India,Verified,0.686
+PF-U000266,2024-07-21,Assam,Guwahati,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,1.193
+PF-U000267,2024-10-24,Telangana,Hyderabad,Metro,55+,Female,Android,Organic,SBI,Verified,2.17
+PF-U000268,2024-07-10,Telangana,Hyderabad,Metro,25-34,Female,iOS,Organic,Kotak Mahindra Bank,Verified,0.448
+PF-U000269,2024-06-05,Bihar,Patna,Tier2/3,18-24,Male,iOS,Bank_Partnership,HDFC Bank,Verified,0.669
+PF-U000270,2024-02-16,Tamil Nadu,Chennai,Metro,25-34,Female,Android,Paid_Ads,Punjab National Bank,Verified,0.848
+PF-U000271,2024-04-02,Maharashtra,Mumbai,Metro,45-54,Male,iOS,Bank_Partnership,Kotak Mahindra Bank,Verified,0.492
+PF-U000272,2024-07-29,Madhya Pradesh,Indore,Tier2/3,45-54,Male,iOS,Referral,HDFC Bank,Verified,0.931
+PF-U000273,2024-03-31,Rajasthan,Jaipur,Tier2/3,18-24,Male,Android,Social_Media,Kotak Mahindra Bank,Verified,2.238
+PF-U000274,2025-05-17,Delhi,New Delhi,Metro,35-44,Male,iOS,Organic,ICICI Bank,Pending,0.359
+PF-U000275,2025-07-09,West Bengal,Kolkata,Tier2/3,18-24,Male,Android,Organic,ICICI Bank,Verified,2.288
+PF-U000276,2025-01-10,Karnataka,Bengaluru,Metro,25-34,Male,Android,Bank_Partnership,Punjab National Bank,Verified,0.712
+PF-U000277,2024-11-18,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,iOS,Paid_Ads,ICICI Bank,Verified,0.634
+PF-U000278,2025-03-24,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,SBI,Verified,0.844
+PF-U000279,2025-10-26,Karnataka,Bengaluru,Metro,45-54,Male,Android,Paid_Ads,Axis Bank,Verified,1.154
+PF-U000280,2025-10-13,Assam,Guwahati,Tier2/3,25-34,Male,iOS,Bank_Partnership,SBI,Verified,1.225
+PF-U000281,2024-03-18,Odisha,Bhubaneswar,Tier2/3,55+,Female,iOS,Referral,ICICI Bank,Verified,0.752
+PF-U000282,2024-08-04,Karnataka,Bengaluru,Metro,25-34,Female,iOS,Organic,HDFC Bank,Verified,2.701
+PF-U000283,2024-09-18,Madhya Pradesh,Indore,Tier2/3,25-34,Female,iOS,Bank_Partnership,HDFC Bank,Verified,0.768
+PF-U000284,2024-09-28,Maharashtra,Mumbai,Metro,35-44,Male,Android,Organic,ICICI Bank,Verified,1.817
+PF-U000285,2025-05-05,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Social_Media,ICICI Bank,Verified,0.949
+PF-U000286,2025-01-25,Haryana,Gurugram,Tier2/3,45-54,Female,Android,Bank_Partnership,Bank of Baroda,Verified,1.36
+PF-U000287,2024-03-26,Karnataka,Bengaluru,Metro,55+,Male,Android,Organic,ICICI Bank,Verified,1.444
+PF-U000288,2024-12-27,Karnataka,Bengaluru,Metro,35-44,Male,Android,Referral,Kotak Mahindra Bank,Verified,0.998
+PF-U000289,2025-04-05,Bihar,Patna,Tier2/3,25-34,Male,Android,Paid_Ads,SBI,Verified,3.812
+PF-U000290,2024-05-22,Delhi,New Delhi,Metro,25-34,Male,Android,Organic,SBI,Verified,0.997
+PF-U000291,2025-10-03,Karnataka,Bengaluru,Metro,35-44,Male,Android,Referral,Punjab National Bank,Verified,1.554
+PF-U000292,2024-03-29,Maharashtra,Mumbai,Metro,45-54,Male,Android,Paid_Ads,ICICI Bank,Verified,0.697
+PF-U000293,2025-11-22,Rajasthan,Jaipur,Tier2/3,35-44,Female,Android,Referral,Bank of Baroda,Verified,0.499
+PF-U000294,2024-05-20,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.776
+PF-U000295,2025-10-09,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,ICICI Bank,Pending,0.166
+PF-U000296,2025-11-10,Telangana,Hyderabad,Metro,25-34,Male,Android,Organic,Canara Bank,Verified,0.651
+PF-U000297,2025-12-21,Uttar Pradesh,Lucknow,Tier2/3,45-54,Male,Android,Social_Media,HDFC Bank,Verified,0.62
+PF-U000298,2025-09-16,Haryana,Gurugram,Tier2/3,45-54,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.393
+PF-U000299,2025-09-03,Karnataka,Bengaluru,Metro,25-34,Female,Android,Bank_Partnership,SBI,Verified,1.087
+PF-U000300,2025-06-16,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Organic,Union Bank of India,Pending,0.546
+PF-U000301,2025-09-03,Karnataka,Bengaluru,Metro,55+,Male,Android,Referral,SBI,Verified,1.196
+PF-U000302,2024-06-23,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,Kotak Mahindra Bank,Verified,1.375
+PF-U000303,2025-04-13,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Organic,ICICI Bank,Verified,2.685
+PF-U000304,2025-03-30,Andhra Pradesh,Vijayawada,Tier2/3,45-54,Female,Android,Bank_Partnership,Punjab National Bank,Verified,2.04
+PF-U000305,2025-10-17,Andhra Pradesh,Vijayawada,Tier2/3,55+,Male,Android,Organic,Kotak Mahindra Bank,Pending,0.629
+PF-U000306,2025-02-25,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,iOS,Referral,HDFC Bank,Verified,0.704
+PF-U000307,2025-01-04,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Paid_Ads,Union Bank of India,Verified,1.332
+PF-U000308,2025-06-15,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Organic,ICICI Bank,Verified,0.737
+PF-U000309,2024-10-11,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Referral,Punjab National Bank,Verified,2.294
+PF-U000310,2024-06-28,Telangana,Hyderabad,Metro,25-34,Male,Android,Paid_Ads,SBI,Verified,1.277
+PF-U000311,2025-03-07,Other,Other City,Tier2/3,55+,Female,iOS,Referral,Punjab National Bank,Verified,0.641
+PF-U000312,2025-01-26,Karnataka,Bengaluru,Metro,55+,Female,Android,Paid_Ads,ICICI Bank,Verified,3.305
+PF-U000313,2024-09-14,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,iOS,Organic,SBI,Verified,3.08
+PF-U000314,2024-12-23,Bihar,Patna,Tier2/3,25-34,Female,Android,Referral,Canara Bank,Verified,1.961
+PF-U000315,2024-12-22,Odisha,Bhubaneswar,Tier2/3,35-44,Male,iOS,Bank_Partnership,Bank of Baroda,Verified,1.108
+PF-U000316,2024-11-25,Maharashtra,Mumbai,Metro,35-44,Male,iOS,Paid_Ads,ICICI Bank,Verified,1.86
+PF-U000317,2024-12-31,Telangana,Hyderabad,Metro,35-44,Female,Android,Bank_Partnership,Bank of Baroda,Verified,0.711
+PF-U000318,2025-07-12,Chhattisgarh,Raipur,Tier2/3,55+,Female,Android,Organic,Bank of Baroda,Verified,0.616
+PF-U000319,2024-11-03,Maharashtra,Mumbai,Metro,35-44,Female,iOS,Paid_Ads,Axis Bank,Verified,0.942
+PF-U000320,2025-12-05,Maharashtra,Mumbai,Metro,25-34,Female,Android,Referral,HDFC Bank,Verified,3.257
+PF-U000321,2025-11-17,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Organic,ICICI Bank,Verified,1.004
+PF-U000322,2025-03-09,West Bengal,Kolkata,Tier2/3,45-54,Male,iOS,Paid_Ads,HDFC Bank,Verified,1.688
+PF-U000323,2024-11-25,Gujarat,Ahmedabad,Tier2/3,18-24,Female,Android,Bank_Partnership,SBI,Verified,1.364
+PF-U000324,2025-04-12,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,Bank of Baroda,Verified,1.044
+PF-U000325,2025-10-12,Karnataka,Bengaluru,Metro,25-34,Male,Android,Paid_Ads,Punjab National Bank,Verified,0.521
+PF-U000326,2025-06-22,Delhi,New Delhi,Metro,35-44,Male,Android,Social_Media,ICICI Bank,Verified,0.232
+PF-U000327,2025-09-17,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,1.206
+PF-U000328,2025-04-11,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Bank_Partnership,SBI,Verified,1.405
+PF-U000329,2025-06-11,Maharashtra,Mumbai,Metro,45-54,Female,iOS,Organic,HDFC Bank,Verified,1.246
+PF-U000330,2024-10-27,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,Punjab National Bank,Verified,0.72
+PF-U000331,2025-08-09,Karnataka,Bengaluru,Metro,18-24,Female,Android,Bank_Partnership,SBI,Verified,0.308
+PF-U000332,2024-08-21,Tamil Nadu,Chennai,Metro,25-34,Male,iOS,Organic,HDFC Bank,Verified,0.531
+PF-U000333,2025-07-17,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Paid_Ads,SBI,Verified,0.401
+PF-U000334,2025-10-18,Karnataka,Bengaluru,Metro,35-44,Male,Android,Bank_Partnership,SBI,Verified,2.774
+PF-U000335,2024-06-21,Bihar,Patna,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,0.994
+PF-U000336,2025-05-31,Telangana,Hyderabad,Metro,25-34,Female,Android,Referral,Axis Bank,Pending,0.1
+PF-U000337,2024-05-16,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Organic,Bank of Baroda,Verified,2.015
+PF-U000338,2025-08-04,Telangana,Hyderabad,Metro,18-24,Male,iOS,Paid_Ads,SBI,Verified,1.094
+PF-U000339,2024-05-05,Assam,Guwahati,Tier2/3,35-44,Male,Android,Paid_Ads,Axis Bank,Verified,0.925
+PF-U000340,2025-11-28,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Axis Bank,Pending,0.475
+PF-U000341,2024-06-26,Assam,Guwahati,Tier2/3,25-34,Male,Android,Organic,ICICI Bank,Verified,0.368
+PF-U000342,2025-12-10,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Paid_Ads,Union Bank of India,Verified,0.354
+PF-U000343,2025-09-15,Delhi,New Delhi,Metro,25-34,Male,iOS,Bank_Partnership,Punjab National Bank,Verified,0.657
+PF-U000344,2025-05-18,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,iOS,Bank_Partnership,SBI,Verified,2.328
+PF-U000345,2025-09-05,Odisha,Bhubaneswar,Tier2/3,25-34,Female,Android,Organic,HDFC Bank,Verified,1.191
+PF-U000346,2025-09-12,West Bengal,Kolkata,Tier2/3,45-54,Male,Android,Organic,Axis Bank,Verified,0.822
+PF-U000347,2025-12-03,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,Kotak Mahindra Bank,Verified,5.348
+PF-U000348,2024-10-01,Madhya Pradesh,Indore,Tier2/3,18-24,Male,iOS,Paid_Ads,HDFC Bank,Verified,0.314
+PF-U000349,2025-05-16,Bihar,Patna,Tier2/3,35-44,Male,Android,Bank_Partnership,SBI,Verified,1.348
+PF-U000350,2024-05-16,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,HDFC Bank,Verified,1.045
+PF-U000351,2025-06-01,Odisha,Bhubaneswar,Tier2/3,35-44,Male,Android,Social_Media,Union Bank of India,Verified,1.402
+PF-U000352,2024-07-26,Delhi,New Delhi,Metro,25-34,Male,Android,Bank_Partnership,Axis Bank,Verified,0.96
+PF-U000353,2025-05-01,Bihar,Patna,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,2.009
+PF-U000354,2025-05-05,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,IndusInd Bank,Verified,1.577
+PF-U000355,2025-02-27,Uttarakhand,Dehradun,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,1.824
+PF-U000356,2025-04-04,Madhya Pradesh,Indore,Tier2/3,18-24,Male,Android,Paid_Ads,Kotak Mahindra Bank,Pending,0.315
+PF-U000357,2025-08-26,West Bengal,Kolkata,Tier2/3,35-44,Female,iOS,Paid_Ads,Bank of Baroda,Verified,0.4
+PF-U000358,2025-09-14,Karnataka,Bengaluru,Metro,18-24,Male,Android,Organic,SBI,Verified,1.784
+PF-U000359,2025-03-16,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Referral,Punjab National Bank,Verified,1.957
+PF-U000360,2025-05-22,Gujarat,Ahmedabad,Tier2/3,35-44,Male,Android,Social_Media,Punjab National Bank,Verified,1.43
+PF-U000361,2025-11-25,Karnataka,Bengaluru,Metro,18-24,Male,Android,Bank_Partnership,Canara Bank,Verified,1.682
+PF-U000362,2024-06-09,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,iOS,Bank_Partnership,ICICI Bank,Verified,0.821
+PF-U000363,2024-06-06,Karnataka,Bengaluru,Metro,35-44,Female,Android,Organic,SBI,Verified,2.248
+PF-U000364,2024-05-08,Karnataka,Bengaluru,Metro,25-34,Female,Android,Referral,HDFC Bank,Verified,0.775
+PF-U000365,2025-06-26,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Bank_Partnership,ICICI Bank,Verified,2.397
+PF-U000366,2025-01-27,West Bengal,Kolkata,Tier2/3,45-54,Female,Android,Paid_Ads,Punjab National Bank,Verified,1.212
+PF-U000367,2025-08-31,Uttar Pradesh,Lucknow,Tier2/3,18-24,Female,Android,Referral,Bank of Baroda,Verified,0.779
+PF-U000368,2025-07-03,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Organic,ICICI Bank,Verified,1.498
+PF-U000369,2024-11-29,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Bank_Partnership,Bank of Baroda,Verified,0.742
+PF-U000370,2025-11-08,Madhya Pradesh,Indore,Tier2/3,45-54,Male,Android,Organic,SBI,Verified,1.067
+PF-U000371,2025-08-25,Maharashtra,Mumbai,Metro,45-54,Female,Android,Organic,Punjab National Bank,Verified,3.202
+PF-U000372,2024-10-14,Bihar,Patna,Tier2/3,25-34,Female,Android,Organic,Union Bank of India,Verified,2.085
+PF-U000373,2024-12-21,Bihar,Patna,Tier2/3,25-34,Female,iOS,Paid_Ads,Union Bank of India,Verified,0.556
+PF-U000374,2024-11-15,Rajasthan,Jaipur,Tier2/3,35-44,Male,Android,Referral,Union Bank of India,Verified,0.841
+PF-U000375,2024-07-14,Bihar,Patna,Tier2/3,45-54,Male,iOS,Social_Media,Union Bank of India,Verified,1.882
+PF-U000376,2024-07-05,Andhra Pradesh,Vijayawada,Tier2/3,45-54,Male,Android,Paid_Ads,HDFC Bank,Verified,1.529
+PF-U000377,2025-11-28,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Paid_Ads,HDFC Bank,Verified,1.726
+PF-U000378,2025-02-09,Gujarat,Ahmedabad,Tier2/3,35-44,Male,iOS,Social_Media,Axis Bank,Verified,2.745
+PF-U000379,2025-01-03,Tamil Nadu,Chennai,Metro,18-24,Male,iOS,Organic,SBI,Verified,0.409
+PF-U000380,2025-08-06,Delhi,New Delhi,Metro,25-34,Male,iOS,Bank_Partnership,HDFC Bank,Verified,0.17
+PF-U000381,2025-04-23,Maharashtra,Mumbai,Metro,18-24,Female,Android,Organic,Axis Bank,Pending,0.173
+PF-U000382,2025-11-28,Karnataka,Bengaluru,Metro,55+,Male,Android,Organic,Canara Bank,Verified,1.835
+PF-U000383,2025-09-04,Haryana,Gurugram,Tier2/3,18-24,Male,Android,Organic,ICICI Bank,Verified,0.257
+PF-U000384,2025-03-08,Telangana,Hyderabad,Metro,25-34,Female,Android,Organic,Punjab National Bank,Verified,0.875
+PF-U000385,2024-12-29,Rajasthan,Jaipur,Tier2/3,35-44,Female,Android,Organic,Bank of Baroda,Verified,1.517
+PF-U000386,2025-12-25,Telangana,Hyderabad,Metro,18-24,Male,iOS,Organic,Axis Bank,Verified,0.562
+PF-U000387,2025-07-30,Maharashtra,Mumbai,Metro,45-54,Male,Android,Bank_Partnership,SBI,Verified,0.868
+PF-U000388,2025-12-06,Karnataka,Bengaluru,Metro,18-24,Female,iOS,Referral,Kotak Mahindra Bank,Verified,4.172
+PF-U000389,2024-06-08,West Bengal,Kolkata,Tier2/3,18-24,Female,Android,Paid_Ads,Canara Bank,Pending,0.754
+PF-U000390,2025-10-13,West Bengal,Kolkata,Tier2/3,25-34,Male,iOS,Paid_Ads,Canara Bank,Verified,3.314
+PF-U000391,2025-06-13,Bihar,Patna,Tier2/3,25-34,Male,Android,Referral,Bank of Baroda,Verified,1.968
+PF-U000392,2024-06-11,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Bank_Partnership,SBI,Pending,0.169
+PF-U000393,2025-05-15,Other,Other City,Tier2/3,35-44,Female,Android,Referral,ICICI Bank,Pending,0.448
+PF-U000394,2025-07-12,Karnataka,Bengaluru,Metro,25-34,Female,Android,Bank_Partnership,Axis Bank,Verified,1.709
+PF-U000395,2024-02-01,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,1.374
+PF-U000396,2025-02-20,Andhra Pradesh,Vijayawada,Tier2/3,45-54,Male,iOS,Referral,Bank of Baroda,Verified,0.898
+PF-U000397,2025-09-29,Bihar,Patna,Tier2/3,18-24,Male,Android,Paid_Ads,Canara Bank,Verified,1.32
+PF-U000398,2024-11-01,Tamil Nadu,Chennai,Metro,45-54,Female,iOS,Organic,Bank of Baroda,Verified,0.705
+PF-U000399,2025-02-22,Delhi,New Delhi,Metro,55+,Male,Android,Paid_Ads,Punjab National Bank,Verified,0.467
+PF-U000400,2025-02-12,Bihar,Patna,Tier2/3,35-44,Male,Android,Organic,ICICI Bank,Verified,1.242
+PF-U000401,2024-11-06,Telangana,Hyderabad,Metro,35-44,Female,Android,Organic,Kotak Mahindra Bank,Verified,0.29
+PF-U000402,2025-11-18,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.34
+PF-U000403,2025-09-04,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,1.997
+PF-U000404,2024-05-31,Delhi,New Delhi,Metro,25-34,Female,Android,Bank_Partnership,SBI,Verified,0.614
+PF-U000405,2025-12-30,Telangana,Hyderabad,Metro,25-34,Male,iOS,Organic,SBI,Verified,0.469
+PF-U000406,2025-10-28,Bihar,Patna,Tier2/3,18-24,Male,Android,Paid_Ads,SBI,Verified,1.46
+PF-U000407,2024-10-24,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Bank_Partnership,ICICI Bank,Verified,2.703
+PF-U000408,2025-10-05,West Bengal,Kolkata,Tier2/3,18-24,Male,iOS,Referral,Punjab National Bank,Verified,1.805
+PF-U000409,2024-05-27,Rajasthan,Jaipur,Tier2/3,45-54,Female,iOS,Social_Media,ICICI Bank,Verified,2.18
+PF-U000410,2025-12-31,Gujarat,Ahmedabad,Tier2/3,25-34,Male,iOS,Paid_Ads,Punjab National Bank,Verified,0.35
+PF-U000411,2025-06-30,Rajasthan,Jaipur,Tier2/3,18-24,Male,Android,Paid_Ads,ICICI Bank,Pending,0.211
+PF-U000412,2025-06-21,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Referral,Bank of Baroda,Verified,0.541
+PF-U000413,2024-05-11,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Organic,Axis Bank,Verified,1.14
+PF-U000414,2025-11-07,Maharashtra,Mumbai,Metro,35-44,Female,iOS,Organic,Bank of Baroda,Pending,0.373
+PF-U000415,2024-02-28,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Paid_Ads,SBI,Verified,0.474
+PF-U000416,2024-09-21,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Organic,ICICI Bank,Verified,2.179
+PF-U000417,2024-07-01,Madhya Pradesh,Indore,Tier2/3,25-34,Male,iOS,Social_Media,SBI,Verified,0.384
+PF-U000418,2025-09-02,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Referral,HDFC Bank,Pending,0.231
+PF-U000419,2024-08-18,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,1.293
+PF-U000420,2025-11-14,Karnataka,Bengaluru,Metro,25-34,Male,Android,Paid_Ads,Kotak Mahindra Bank,Pending,0.432
+PF-U000421,2025-06-25,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Referral,HDFC Bank,Verified,0.771
+PF-U000422,2024-03-09,Delhi,New Delhi,Metro,18-24,Female,Android,Organic,HDFC Bank,Verified,2.163
+PF-U000423,2024-01-18,Haryana,Gurugram,Tier2/3,25-34,Male,iOS,Organic,Canara Bank,Verified,0.508
+PF-U000424,2024-03-29,Maharashtra,Mumbai,Metro,25-34,Female,Android,Paid_Ads,Kotak Mahindra Bank,Verified,2.809
+PF-U000425,2025-05-26,Odisha,Bhubaneswar,Tier2/3,45-54,Male,Android,Referral,SBI,Verified,2.594
+PF-U000426,2025-09-16,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,1.93
+PF-U000427,2024-09-19,Karnataka,Bengaluru,Metro,35-44,Male,Android,Bank_Partnership,Punjab National Bank,Verified,1.048
+PF-U000428,2025-10-12,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Paid_Ads,SBI,Pending,0.396
+PF-U000429,2024-04-04,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Bank of Baroda,Verified,0.462
+PF-U000430,2025-09-15,Haryana,Gurugram,Tier2/3,35-44,Male,Android,Referral,SBI,Verified,0.927
+PF-U000431,2025-11-23,Gujarat,Ahmedabad,Tier2/3,45-54,Female,Android,Organic,Kotak Mahindra Bank,Verified,1.576
+PF-U000432,2025-08-30,Bihar,Patna,Tier2/3,25-34,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,0.347
+PF-U000433,2025-07-19,Bihar,Patna,Tier2/3,25-34,Female,Android,Organic,SBI,Pending,0.431
+PF-U000434,2025-10-06,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,Bank of Baroda,Verified,1.733
+PF-U000435,2024-03-14,Assam,Guwahati,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,1.082
+PF-U000436,2024-08-21,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Organic,ICICI Bank,Verified,0.572
+PF-U000437,2024-06-14,Haryana,Gurugram,Tier2/3,25-34,Male,iOS,Social_Media,Punjab National Bank,Verified,1.223
+PF-U000438,2025-03-24,Madhya Pradesh,Indore,Tier2/3,18-24,Male,Android,Referral,IndusInd Bank,Verified,1.229
+PF-U000439,2025-08-15,Tamil Nadu,Chennai,Metro,55+,Male,iOS,Organic,HDFC Bank,Verified,1.125
+PF-U000440,2025-06-09,Odisha,Bhubaneswar,Tier2/3,45-54,Male,Android,Bank_Partnership,HDFC Bank,Verified,2.524
+PF-U000441,2025-10-13,Maharashtra,Mumbai,Metro,25-34,Female,Android,Social_Media,SBI,Pending,0.387
+PF-U000442,2024-07-12,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,1.135
+PF-U000443,2025-08-09,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,1.191
+PF-U000444,2024-08-13,Maharashtra,Mumbai,Metro,18-24,Male,iOS,Bank_Partnership,HDFC Bank,Verified,2.095
+PF-U000445,2024-10-14,Bihar,Patna,Tier2/3,35-44,Male,Android,Organic,Bank of Baroda,Pending,0.088
+PF-U000446,2025-07-26,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,iOS,Bank_Partnership,SBI,Verified,1.163
+PF-U000447,2025-12-21,Odisha,Bhubaneswar,Tier2/3,18-24,Female,iOS,Organic,Bank of Baroda,Verified,0.683
+PF-U000448,2025-05-29,Karnataka,Bengaluru,Metro,18-24,Other,iOS,Social_Media,SBI,Verified,1.397
+PF-U000449,2024-04-01,Karnataka,Bengaluru,Metro,18-24,Female,iOS,Organic,Bank of Baroda,Verified,1.999
+PF-U000450,2025-06-01,Delhi,New Delhi,Metro,35-44,Female,Android,Bank_Partnership,Union Bank of India,Pending,0.349
+PF-U000451,2024-03-17,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,iOS,Referral,Axis Bank,Verified,4.877
+PF-U000452,2025-10-31,Maharashtra,Mumbai,Metro,25-34,Female,Android,Organic,Axis Bank,Verified,0.453
+PF-U000453,2025-07-26,Rajasthan,Jaipur,Tier2/3,55+,Male,Android,Referral,Kotak Mahindra Bank,Pending,0.255
+PF-U000454,2024-07-27,Madhya Pradesh,Indore,Tier2/3,18-24,Male,Android,Bank_Partnership,Axis Bank,Verified,0.512
+PF-U000455,2024-05-12,Maharashtra,Mumbai,Metro,25-34,Male,Android,Paid_Ads,ICICI Bank,Verified,0.983
+PF-U000456,2024-08-05,Bihar,Patna,Tier2/3,18-24,Female,Android,Referral,SBI,Verified,0.204
+PF-U000457,2025-12-21,Maharashtra,Mumbai,Metro,45-54,Other,Android,Referral,IndusInd Bank,Verified,1.022
+PF-U000458,2025-02-22,Bihar,Patna,Tier2/3,25-34,Female,Android,Organic,Kotak Mahindra Bank,Verified,2.366
+PF-U000459,2025-09-06,Telangana,Hyderabad,Metro,25-34,Female,iOS,Social_Media,ICICI Bank,Verified,1.261
+PF-U000460,2025-06-13,Rajasthan,Jaipur,Tier2/3,45-54,Female,Android,Paid_Ads,SBI,Verified,0.642
+PF-U000461,2025-05-05,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Bank_Partnership,Canara Bank,Verified,1.823
+PF-U000462,2024-07-03,Bihar,Patna,Tier2/3,45-54,Female,iOS,Organic,SBI,Verified,1.867
+PF-U000463,2025-12-03,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,SBI,Verified,1.423
+PF-U000464,2024-11-06,Delhi,New Delhi,Metro,25-34,Male,Android,Referral,ICICI Bank,Verified,0.752
+PF-U000465,2025-05-09,Telangana,Hyderabad,Metro,35-44,Male,Android,Organic,ICICI Bank,Pending,0.251
+PF-U000466,2025-07-20,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Organic,Bank of Baroda,Verified,1.351
+PF-U000467,2025-06-20,Telangana,Hyderabad,Metro,55+,Female,Android,Paid_Ads,SBI,Pending,0.156
+PF-U000468,2025-11-30,Bihar,Patna,Tier2/3,45-54,Male,Android,Organic,IndusInd Bank,Verified,1.164
+PF-U000469,2024-07-06,Odisha,Bhubaneswar,Tier2/3,45-54,Male,Android,Organic,Union Bank of India,Verified,1.342
+PF-U000470,2025-03-26,Karnataka,Bengaluru,Metro,45-54,Male,iOS,Referral,Axis Bank,Verified,0.358
+PF-U000471,2025-01-17,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Organic,Bank of Baroda,Verified,1.516
+PF-U000472,2025-03-04,West Bengal,Kolkata,Tier2/3,18-24,Male,Android,Organic,SBI,Verified,1.23
+PF-U000473,2024-06-09,West Bengal,Kolkata,Tier2/3,18-24,Female,iOS,Referral,HDFC Bank,Verified,0.281
+PF-U000474,2024-06-23,Tamil Nadu,Chennai,Metro,18-24,Female,Android,Paid_Ads,HDFC Bank,Verified,1.089
+PF-U000475,2024-10-20,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,SBI,Verified,1.217
+PF-U000476,2024-11-08,Bihar,Patna,Tier2/3,25-34,Male,iOS,Organic,IndusInd Bank,Verified,2.348
+PF-U000477,2025-02-02,Delhi,New Delhi,Metro,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,2.006
+PF-U000478,2025-05-29,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Paid_Ads,ICICI Bank,Verified,0.397
+PF-U000479,2025-06-12,Assam,Guwahati,Tier2/3,18-24,Female,iOS,Paid_Ads,Bank of Baroda,Verified,1.186
+PF-U000480,2025-01-22,Tamil Nadu,Chennai,Metro,45-54,Male,Android,Referral,HDFC Bank,Pending,0.099
+PF-U000481,2025-01-20,Madhya Pradesh,Indore,Tier2/3,35-44,Female,iOS,Referral,Canara Bank,Verified,0.917
+PF-U000482,2024-09-02,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,1.18
+PF-U000483,2025-05-15,West Bengal,Kolkata,Tier2/3,25-34,Female,iOS,Referral,HDFC Bank,Pending,0.193
+PF-U000484,2024-11-17,Karnataka,Bengaluru,Metro,18-24,Male,Android,Referral,SBI,Verified,1.346
+PF-U000485,2024-03-09,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,iOS,Social_Media,SBI,Verified,2.25
+PF-U000486,2025-01-27,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,SBI,Verified,0.601
+PF-U000487,2025-03-04,Bihar,Patna,Tier2/3,25-34,Male,Android,Social_Media,Punjab National Bank,Verified,3.155
+PF-U000488,2024-09-09,Haryana,Gurugram,Tier2/3,18-24,Male,Android,Organic,Axis Bank,Verified,0.625
+PF-U000489,2025-05-05,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Referral,Bank of Baroda,Pending,0.614
+PF-U000490,2025-05-01,Telangana,Hyderabad,Metro,25-34,Male,Android,Bank_Partnership,Axis Bank,Verified,1.347
+PF-U000491,2025-07-21,Rajasthan,Jaipur,Tier2/3,25-34,Male,Android,Organic,ICICI Bank,Verified,0.413
+PF-U000492,2025-06-20,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Referral,ICICI Bank,Verified,2.46
+PF-U000493,2025-06-22,Gujarat,Ahmedabad,Tier2/3,35-44,Male,Android,Social_Media,SBI,Pending,0.058
+PF-U000494,2024-11-17,Karnataka,Bengaluru,Metro,18-24,Female,iOS,Organic,ICICI Bank,Verified,3.937
+PF-U000495,2025-09-08,Bihar,Patna,Tier2/3,25-34,Male,iOS,Referral,Punjab National Bank,Verified,0.713
+PF-U000496,2025-04-21,Delhi,New Delhi,Metro,35-44,Male,Android,Paid_Ads,Union Bank of India,Verified,0.555
+PF-U000497,2025-02-04,Maharashtra,Mumbai,Metro,18-24,Male,Android,Bank_Partnership,IndusInd Bank,Verified,0.731
+PF-U000498,2025-06-07,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Other,iOS,Paid_Ads,Bank of Baroda,Verified,1.181
+PF-U000499,2024-12-18,Chhattisgarh,Raipur,Tier2/3,18-24,Male,iOS,Referral,Axis Bank,Verified,1.877
+PF-U000500,2025-03-29,Delhi,New Delhi,Metro,35-44,Male,iOS,Paid_Ads,Axis Bank,Pending,0.103
+PF-U000501,2025-08-10,Karnataka,Bengaluru,Metro,18-24,Female,Android,Social_Media,Axis Bank,Verified,0.379
+PF-U000502,2025-11-01,Delhi,New Delhi,Metro,18-24,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,2.316
+PF-U000503,2025-11-20,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Organic,Axis Bank,Verified,1.149
+PF-U000504,2025-03-23,Rajasthan,Jaipur,Tier2/3,25-34,Male,Android,Bank_Partnership,ICICI Bank,Verified,1.293
+PF-U000505,2025-04-03,Delhi,New Delhi,Metro,45-54,Male,Android,Referral,Bank of Baroda,Verified,0.527
+PF-U000506,2025-09-15,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Organic,HDFC Bank,Verified,0.899
+PF-U000507,2024-11-15,Gujarat,Ahmedabad,Tier2/3,45-54,Female,iOS,Paid_Ads,ICICI Bank,Verified,0.569
+PF-U000508,2025-10-05,West Bengal,Kolkata,Tier2/3,18-24,Female,Android,Organic,ICICI Bank,Verified,1.213
+PF-U000509,2025-03-17,Madhya Pradesh,Indore,Tier2/3,25-34,Male,iOS,Organic,Punjab National Bank,Verified,0.381
+PF-U000510,2024-06-05,Gujarat,Ahmedabad,Tier2/3,25-34,Male,iOS,Bank_Partnership,HDFC Bank,Verified,0.991
+PF-U000511,2024-04-21,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,iOS,Referral,Kotak Mahindra Bank,Verified,0.817
+PF-U000512,2025-10-08,Chhattisgarh,Raipur,Tier2/3,55+,Female,iOS,Paid_Ads,Axis Bank,Verified,1.659
+PF-U000513,2024-04-02,Chhattisgarh,Raipur,Tier2/3,35-44,Male,Android,Bank_Partnership,Axis Bank,Verified,0.336
+PF-U000514,2024-10-21,Bihar,Patna,Tier2/3,45-54,Male,Android,Referral,Punjab National Bank,Pending,0.269
+PF-U000515,2024-11-30,Madhya Pradesh,Indore,Tier2/3,18-24,Female,iOS,Paid_Ads,Kotak Mahindra Bank,Verified,0.526
+PF-U000516,2024-07-27,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Axis Bank,Verified,1.457
+PF-U000517,2024-11-15,Maharashtra,Mumbai,Metro,25-34,Male,Android,Referral,Axis Bank,Verified,0.737
+PF-U000518,2025-08-14,Bihar,Patna,Tier2/3,25-34,Male,iOS,Organic,IndusInd Bank,Verified,0.231
+PF-U000519,2024-02-05,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,iOS,Referral,HDFC Bank,Verified,0.961
+PF-U000520,2025-09-30,Karnataka,Bengaluru,Metro,18-24,Female,Android,Referral,HDFC Bank,Verified,1.224
+PF-U000521,2025-10-16,Tamil Nadu,Chennai,Metro,35-44,Female,iOS,Organic,HDFC Bank,Verified,2.164
+PF-U000522,2024-12-26,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Kotak Mahindra Bank,Verified,1.965
+PF-U000523,2024-07-10,Bihar,Patna,Tier2/3,18-24,Male,iOS,Organic,ICICI Bank,Pending,0.249
+PF-U000524,2025-05-23,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,SBI,Verified,0.668
+PF-U000525,2024-06-09,Maharashtra,Mumbai,Metro,55+,Male,Android,Bank_Partnership,Union Bank of India,Verified,0.415
+PF-U000526,2024-12-21,Karnataka,Bengaluru,Metro,35-44,Male,Android,Social_Media,Kotak Mahindra Bank,Verified,0.92
+PF-U000527,2025-12-10,Telangana,Hyderabad,Metro,35-44,Female,Android,Referral,Punjab National Bank,Verified,0.424
+PF-U000528,2025-12-29,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Paid_Ads,SBI,Verified,0.727
+PF-U000529,2025-08-30,Chhattisgarh,Raipur,Tier2/3,25-34,Female,Android,Organic,Axis Bank,Verified,0.68
+PF-U000530,2024-11-13,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Bank_Partnership,ICICI Bank,Verified,1.604
+PF-U000531,2025-07-13,Karnataka,Bengaluru,Metro,25-34,Female,Android,Referral,Punjab National Bank,Verified,1.844
+PF-U000532,2025-07-23,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Organic,HDFC Bank,Verified,1.671
+PF-U000533,2025-01-06,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Referral,ICICI Bank,Verified,1.25
+PF-U000534,2025-06-15,Karnataka,Bengaluru,Metro,55+,Female,iOS,Referral,Punjab National Bank,Verified,0.849
+PF-U000535,2024-01-29,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Organic,Punjab National Bank,Verified,0.999
+PF-U000536,2024-08-26,Rajasthan,Jaipur,Tier2/3,35-44,Female,Android,Organic,ICICI Bank,Verified,0.611
+PF-U000537,2025-04-06,Bihar,Patna,Tier2/3,18-24,Male,Android,Organic,ICICI Bank,Verified,4.037
+PF-U000538,2024-07-19,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Organic,SBI,Verified,1.584
+PF-U000539,2024-07-21,Rajasthan,Jaipur,Tier2/3,18-24,Male,Android,Organic,Canara Bank,Pending,0.074
+PF-U000540,2025-10-05,West Bengal,Kolkata,Tier2/3,18-24,Male,Android,Paid_Ads,Union Bank of India,Verified,0.732
+PF-U000541,2025-12-26,Gujarat,Ahmedabad,Tier2/3,35-44,Male,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,0.494
+PF-U000542,2025-04-25,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,0.454
+PF-U000543,2025-10-06,Delhi,New Delhi,Metro,18-24,Male,Android,Organic,Axis Bank,Verified,0.651
+PF-U000544,2025-12-26,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Organic,ICICI Bank,Verified,0.37
+PF-U000545,2024-06-29,Karnataka,Bengaluru,Metro,45-54,Male,Android,Bank_Partnership,SBI,Verified,1.814
+PF-U000546,2025-02-16,Odisha,Bhubaneswar,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,1.637
+PF-U000547,2025-01-09,Chhattisgarh,Raipur,Tier2/3,18-24,Male,Android,Social_Media,SBI,Verified,0.586
+PF-U000548,2024-04-30,Maharashtra,Mumbai,Metro,18-24,Female,Android,Organic,SBI,Verified,1.886
+PF-U000549,2025-08-21,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,HDFC Bank,Verified,1.116
+PF-U000550,2025-02-06,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,Android,Bank_Partnership,Canara Bank,Verified,3.388
+PF-U000551,2025-03-01,Delhi,New Delhi,Metro,25-34,Female,Android,Referral,HDFC Bank,Verified,4.39
+PF-U000552,2024-07-08,West Bengal,Kolkata,Tier2/3,18-24,Female,iOS,Organic,SBI,Verified,0.37
+PF-U000553,2024-08-03,Madhya Pradesh,Indore,Tier2/3,18-24,Female,Android,Organic,Bank of Baroda,Verified,1.75
+PF-U000554,2025-11-12,Karnataka,Bengaluru,Metro,18-24,Female,Android,Social_Media,ICICI Bank,Verified,1.045
+PF-U000555,2024-03-20,Bihar,Patna,Tier2/3,18-24,Male,Android,Referral,HDFC Bank,Verified,0.6
+PF-U000556,2024-09-15,Maharashtra,Mumbai,Metro,25-34,Male,Android,Referral,SBI,Verified,0.694
+PF-U000557,2024-10-30,Delhi,New Delhi,Metro,25-34,Male,iOS,Organic,HDFC Bank,Verified,1.62
+PF-U000558,2025-03-15,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,iOS,Referral,ICICI Bank,Verified,3.347
+PF-U000559,2025-05-14,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,Android,Organic,Kotak Mahindra Bank,Verified,0.436
+PF-U000560,2025-03-17,Madhya Pradesh,Indore,Tier2/3,55+,Female,Android,Referral,Axis Bank,Verified,3.62
+PF-U000561,2024-05-04,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Paid_Ads,Union Bank of India,Verified,1.131
+PF-U000562,2024-09-23,Delhi,New Delhi,Metro,35-44,Female,Android,Organic,SBI,Verified,0.844
+PF-U000563,2025-10-09,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Organic,Union Bank of India,Verified,0.566
+PF-U000564,2025-06-14,Gujarat,Ahmedabad,Tier2/3,25-34,Female,Android,Bank_Partnership,SBI,Verified,4.947
+PF-U000565,2025-06-20,Bihar,Patna,Tier2/3,18-24,Female,Android,Organic,Axis Bank,Verified,0.714
+PF-U000566,2025-07-03,Gujarat,Ahmedabad,Tier2/3,18-24,Male,iOS,Organic,HDFC Bank,Verified,1.172
+PF-U000567,2025-08-25,Maharashtra,Mumbai,Metro,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,3.335
+PF-U000568,2024-04-05,Karnataka,Bengaluru,Metro,18-24,Female,Android,Bank_Partnership,HDFC Bank,Verified,0.937
+PF-U000569,2024-12-22,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Referral,ICICI Bank,Verified,1.132
+PF-U000570,2025-04-15,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Paid_Ads,Punjab National Bank,Verified,0.657
+PF-U000571,2024-12-03,Karnataka,Bengaluru,Metro,35-44,Male,Android,Paid_Ads,ICICI Bank,Verified,1.927
+PF-U000572,2025-10-09,Karnataka,Bengaluru,Metro,18-24,Female,Android,Bank_Partnership,HDFC Bank,Pending,0.163
+PF-U000573,2025-03-10,Odisha,Bhubaneswar,Tier2/3,35-44,Male,iOS,Paid_Ads,Canara Bank,Verified,0.377
+PF-U000574,2025-08-28,Bihar,Patna,Tier2/3,25-34,Female,Android,Paid_Ads,HDFC Bank,Verified,3.281
+PF-U000575,2025-10-13,Tamil Nadu,Chennai,Metro,25-34,Female,Android,Social_Media,Axis Bank,Verified,0.59
+PF-U000576,2025-03-24,Maharashtra,Mumbai,Metro,18-24,Female,Android,Bank_Partnership,Union Bank of India,Verified,0.505
+PF-U000577,2025-11-14,Maharashtra,Mumbai,Metro,25-34,Male,Android,Referral,SBI,Verified,0.861
+PF-U000578,2025-05-14,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,3.833
+PF-U000579,2025-10-13,Tamil Nadu,Chennai,Metro,18-24,Male,Android,Bank_Partnership,Punjab National Bank,Verified,1.122
+PF-U000580,2024-12-04,Delhi,New Delhi,Metro,18-24,Male,Android,Referral,Axis Bank,Verified,0.956
+PF-U000581,2025-03-20,Bihar,Patna,Tier2/3,18-24,Male,iOS,Social_Media,IndusInd Bank,Verified,0.39
+PF-U000582,2025-04-10,Gujarat,Ahmedabad,Tier2/3,35-44,Male,Android,Paid_Ads,SBI,Verified,1.973
+PF-U000583,2024-05-26,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Referral,Canara Bank,Verified,0.68
+PF-U000584,2025-01-13,Other,Other City,Tier2/3,35-44,Female,Android,Bank_Partnership,SBI,Verified,8.0
+PF-U000585,2025-11-18,Uttar Pradesh,Lucknow,Tier2/3,35-44,Female,iOS,Paid_Ads,Kotak Mahindra Bank,Verified,0.445
+PF-U000586,2025-06-10,Maharashtra,Mumbai,Metro,18-24,Female,iOS,Referral,ICICI Bank,Verified,0.932
+PF-U000587,2024-07-31,Gujarat,Ahmedabad,Tier2/3,25-34,Male,iOS,Bank_Partnership,SBI,Verified,0.431
+PF-U000588,2024-12-03,Karnataka,Bengaluru,Metro,35-44,Male,Android,Referral,SBI,Verified,0.68
+PF-U000589,2024-08-12,Delhi,New Delhi,Metro,25-34,Female,iOS,Paid_Ads,HDFC Bank,Verified,1.764
+PF-U000590,2024-02-22,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Bank_Partnership,Bank of Baroda,Verified,1.065
+PF-U000591,2025-11-23,Karnataka,Bengaluru,Metro,35-44,Male,Android,Referral,ICICI Bank,Verified,1.186
+PF-U000592,2025-02-16,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Bank_Partnership,SBI,Verified,1.79
+PF-U000593,2024-11-10,Karnataka,Bengaluru,Metro,55+,Male,Android,Referral,SBI,Verified,0.716
+PF-U000594,2025-05-21,Karnataka,Bengaluru,Metro,18-24,Male,Android,Paid_Ads,Axis Bank,Verified,1.855
+PF-U000595,2024-01-22,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Organic,SBI,Pending,0.184
+PF-U000596,2024-10-19,Delhi,New Delhi,Metro,18-24,Female,Android,Referral,ICICI Bank,Verified,0.312
+PF-U000597,2025-07-22,Karnataka,Bengaluru,Metro,25-34,Female,Android,Paid_Ads,ICICI Bank,Verified,1.947
+PF-U000598,2025-06-11,Karnataka,Bengaluru,Metro,18-24,Female,Android,Referral,SBI,Verified,0.884
+PF-U000599,2025-12-22,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,1.744
+PF-U000600,2025-06-03,Bihar,Patna,Tier2/3,25-34,Male,Android,Referral,Union Bank of India,Verified,0.585
+PF-U000601,2025-03-07,Haryana,Gurugram,Tier2/3,45-54,Female,Android,Organic,SBI,Verified,3.101
+PF-U000602,2025-08-24,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,ICICI Bank,Verified,0.951
+PF-U000603,2025-11-10,Haryana,Gurugram,Tier2/3,25-34,Female,Android,Organic,HDFC Bank,Verified,2.53
+PF-U000604,2025-08-01,Delhi,New Delhi,Metro,25-34,Female,Android,Organic,Kotak Mahindra Bank,Verified,8.0
+PF-U000605,2025-12-12,Karnataka,Bengaluru,Metro,25-34,Male,Android,Paid_Ads,SBI,Verified,0.444
+PF-U000606,2025-09-05,Maharashtra,Mumbai,Metro,25-34,Female,Android,Organic,Bank of Baroda,Verified,1.495
+PF-U000607,2025-10-22,Maharashtra,Mumbai,Metro,25-34,Male,Android,Paid_Ads,Axis Bank,Pending,0.149
+PF-U000608,2024-06-04,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Kotak Mahindra Bank,Verified,0.825
+PF-U000609,2025-08-08,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Social_Media,SBI,Verified,2.513
+PF-U000610,2025-02-10,Delhi,New Delhi,Metro,18-24,Male,iOS,Organic,Bank of Baroda,Verified,0.959
+PF-U000611,2025-04-23,Delhi,New Delhi,Metro,45-54,Female,iOS,Bank_Partnership,HDFC Bank,Verified,1.048
+PF-U000612,2025-06-23,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Paid_Ads,Bank of Baroda,Verified,0.395
+PF-U000613,2025-12-16,Delhi,New Delhi,Metro,18-24,Male,Android,Organic,SBI,Verified,0.512
+PF-U000614,2025-12-23,Bihar,Patna,Tier2/3,25-34,Male,Android,Referral,Bank of Baroda,Pending,0.179
+PF-U000615,2024-10-27,Karnataka,Bengaluru,Metro,35-44,Male,Android,Paid_Ads,Punjab National Bank,Pending,0.244
+PF-U000616,2025-08-08,Karnataka,Bengaluru,Metro,55+,Male,Android,Paid_Ads,Punjab National Bank,Verified,0.7
+PF-U000617,2025-08-18,Maharashtra,Mumbai,Metro,25-34,Female,Android,Organic,Punjab National Bank,Verified,1.488
+PF-U000618,2024-12-08,Karnataka,Bengaluru,Metro,35-44,Male,Android,Social_Media,Bank of Baroda,Verified,1.233
+PF-U000619,2024-06-13,Karnataka,Bengaluru,Metro,35-44,Female,Android,Referral,SBI,Pending,0.192
+PF-U000620,2024-03-15,Maharashtra,Mumbai,Metro,45-54,Male,Android,Social_Media,Axis Bank,Verified,0.71
+PF-U000621,2025-09-02,Chhattisgarh,Raipur,Tier2/3,25-34,Male,Android,Bank_Partnership,Punjab National Bank,Verified,1.011
+PF-U000622,2025-03-14,West Bengal,Kolkata,Tier2/3,18-24,Male,Android,Bank_Partnership,Canara Bank,Verified,0.441
+PF-U000623,2025-12-24,Chhattisgarh,Raipur,Tier2/3,35-44,Female,Android,Paid_Ads,Canara Bank,Verified,0.32
+PF-U000624,2025-02-27,Karnataka,Bengaluru,Metro,45-54,Male,Android,Social_Media,Union Bank of India,Verified,0.227
+PF-U000625,2025-12-20,Telangana,Hyderabad,Metro,55+,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.747
+PF-U000626,2025-01-22,Karnataka,Bengaluru,Metro,25-34,Female,Android,Paid_Ads,SBI,Verified,2.141
+PF-U000627,2025-09-11,Bihar,Patna,Tier2/3,25-34,Female,iOS,Organic,IndusInd Bank,Verified,1.116
+PF-U000628,2024-05-05,Karnataka,Bengaluru,Metro,35-44,Female,Android,Bank_Partnership,Canara Bank,Verified,1.88
+PF-U000629,2025-04-25,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,iOS,Referral,SBI,Verified,0.408
+PF-U000630,2025-09-16,Karnataka,Bengaluru,Metro,25-34,Female,Android,Paid_Ads,Punjab National Bank,Verified,3.829
+PF-U000631,2025-11-22,Gujarat,Ahmedabad,Tier2/3,45-54,Female,iOS,Organic,Union Bank of India,Verified,1.925
+PF-U000632,2025-09-27,Gujarat,Ahmedabad,Tier2/3,55+,Male,iOS,Bank_Partnership,ICICI Bank,Verified,0.716
+PF-U000633,2024-03-10,Maharashtra,Mumbai,Metro,35-44,Male,iOS,Referral,ICICI Bank,Verified,2.495
+PF-U000634,2024-12-27,Tamil Nadu,Chennai,Metro,45-54,Male,Android,Social_Media,HDFC Bank,Verified,1.005
+PF-U000635,2024-03-25,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,IndusInd Bank,Verified,2.054
+PF-U000636,2024-05-30,Karnataka,Bengaluru,Metro,35-44,Male,Android,Bank_Partnership,Axis Bank,Verified,1.698
+PF-U000637,2025-07-06,Karnataka,Bengaluru,Metro,35-44,Other,Android,Bank_Partnership,Axis Bank,Verified,0.382
+PF-U000638,2025-07-28,Bihar,Patna,Tier2/3,18-24,Female,Android,Social_Media,SBI,Verified,1.613
+PF-U000639,2025-08-31,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,SBI,Verified,0.514
+PF-U000640,2025-10-21,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,SBI,Verified,0.964
+PF-U000641,2025-08-12,Maharashtra,Mumbai,Metro,45-54,Female,iOS,Bank_Partnership,SBI,Verified,1.062
+PF-U000642,2025-09-15,Telangana,Hyderabad,Metro,35-44,Male,Android,Organic,SBI,Verified,3.324
+PF-U000643,2024-03-25,Telangana,Hyderabad,Metro,18-24,Male,iOS,Referral,ICICI Bank,Verified,1.259
+PF-U000644,2024-09-16,Other,Other City,Tier2/3,35-44,Male,Android,Social_Media,SBI,Pending,0.301
+PF-U000645,2025-06-04,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,HDFC Bank,Verified,1.851
+PF-U000646,2025-10-17,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,SBI,Verified,1.689
+PF-U000647,2024-01-16,Odisha,Bhubaneswar,Tier2/3,35-44,Male,Android,Referral,IndusInd Bank,Verified,0.393
+PF-U000648,2025-03-30,Odisha,Bhubaneswar,Tier2/3,25-34,Female,iOS,Organic,SBI,Verified,0.297
+PF-U000649,2025-07-07,Bihar,Patna,Tier2/3,45-54,Female,Android,Organic,Bank of Baroda,Verified,3.546
+PF-U000650,2024-02-29,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,1.574
+PF-U000651,2025-01-15,Kerala,Kochi,Tier2/3,25-34,Female,Android,Organic,HDFC Bank,Pending,0.097
+PF-U000652,2025-11-06,Maharashtra,Mumbai,Metro,18-24,Male,iOS,Social_Media,HDFC Bank,Verified,1.626
+PF-U000653,2025-07-04,Assam,Guwahati,Tier2/3,25-34,Male,iOS,Referral,Bank of Baroda,Verified,0.36
+PF-U000654,2024-09-18,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Bank_Partnership,Bank of Baroda,Verified,0.487
+PF-U000655,2025-10-14,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Referral,Bank of Baroda,Pending,0.227
+PF-U000656,2024-12-09,Karnataka,Bengaluru,Metro,45-54,Male,iOS,Paid_Ads,Axis Bank,Verified,1.104
+PF-U000657,2025-10-14,Odisha,Bhubaneswar,Tier2/3,35-44,Male,Android,Referral,HDFC Bank,Verified,0.2
+PF-U000658,2024-11-04,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Organic,Axis Bank,Verified,0.852
+PF-U000659,2025-05-16,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Referral,HDFC Bank,Verified,1.136
+PF-U000660,2025-01-12,Karnataka,Bengaluru,Metro,25-34,Male,Android,Social_Media,Canara Bank,Verified,0.562
+PF-U000661,2024-10-17,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,Android,Organic,Kotak Mahindra Bank,Verified,3.302
+PF-U000662,2025-11-01,Delhi,New Delhi,Metro,25-34,Female,Android,Bank_Partnership,HDFC Bank,Verified,0.899
+PF-U000663,2024-08-09,Maharashtra,Mumbai,Metro,25-34,Male,Android,Paid_Ads,SBI,Pending,0.506
+PF-U000664,2024-05-05,Uttar Pradesh,Lucknow,Tier2/3,25-34,Female,Android,Bank_Partnership,SBI,Verified,1.222
+PF-U000665,2024-12-05,Uttarakhand,Dehradun,Tier2/3,25-34,Female,Android,Bank_Partnership,Canara Bank,Verified,0.892
+PF-U000666,2025-07-30,Telangana,Hyderabad,Metro,55+,Female,Android,Paid_Ads,SBI,Verified,1.764
+PF-U000667,2025-09-19,Other,Other City,Tier2/3,25-34,Female,Android,Paid_Ads,Kotak Mahindra Bank,Verified,1.427
+PF-U000668,2025-12-31,Karnataka,Bengaluru,Metro,18-24,Male,Android,Organic,HDFC Bank,Verified,1.055
+PF-U000669,2024-11-02,Madhya Pradesh,Indore,Tier2/3,35-44,Female,Android,Referral,HDFC Bank,Verified,1.261
+PF-U000670,2025-01-20,Tamil Nadu,Chennai,Metro,25-34,Female,iOS,Paid_Ads,HDFC Bank,Verified,0.559
+PF-U000671,2024-06-25,Chhattisgarh,Raipur,Tier2/3,18-24,Male,Android,Referral,Axis Bank,Verified,0.304
+PF-U000672,2025-05-07,Bihar,Patna,Tier2/3,25-34,Female,iOS,Referral,SBI,Verified,0.467
+PF-U000673,2025-12-30,Other,Other City,Tier2/3,25-34,Male,Android,Organic,HDFC Bank,Verified,1.787
+PF-U000674,2025-07-21,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Referral,Bank of Baroda,Verified,1.359
+PF-U000675,2025-05-19,Gujarat,Ahmedabad,Tier2/3,45-54,Female,Android,Referral,Canara Bank,Verified,0.414
+PF-U000676,2025-01-09,Uttar Pradesh,Lucknow,Tier2/3,55+,Male,iOS,Referral,Punjab National Bank,Verified,0.405
+PF-U000677,2025-11-17,Maharashtra,Mumbai,Metro,25-34,Male,Android,Organic,ICICI Bank,Verified,0.833
+PF-U000678,2025-03-19,Karnataka,Bengaluru,Metro,25-34,Female,Android,Referral,Bank of Baroda,Verified,0.671
+PF-U000679,2024-06-23,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Bank_Partnership,Axis Bank,Verified,0.802
+PF-U000680,2024-12-22,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Referral,Union Bank of India,Verified,1.152
+PF-U000681,2024-04-16,Uttar Pradesh,Lucknow,Tier2/3,45-54,Female,iOS,Paid_Ads,SBI,Verified,0.479
+PF-U000682,2024-08-21,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Organic,ICICI Bank,Verified,0.718
+PF-U000683,2024-02-10,West Bengal,Kolkata,Tier2/3,35-44,Male,Android,Paid_Ads,SBI,Verified,2.507
+PF-U000684,2025-02-19,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Referral,Union Bank of India,Pending,0.173
+PF-U000685,2025-06-12,Karnataka,Bengaluru,Metro,18-24,Male,Android,Organic,ICICI Bank,Verified,1.035
+PF-U000686,2024-12-06,Bihar,Patna,Tier2/3,35-44,Male,Android,Social_Media,Axis Bank,Verified,0.395
+PF-U000687,2025-01-28,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.786
+PF-U000688,2025-12-10,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,Android,Paid_Ads,Kotak Mahindra Bank,Verified,1.816
+PF-U000689,2025-08-19,Rajasthan,Jaipur,Tier2/3,25-34,Male,Android,Social_Media,IndusInd Bank,Verified,1.22
+PF-U000690,2025-04-16,Assam,Guwahati,Tier2/3,35-44,Male,Android,Bank_Partnership,SBI,Verified,0.713
+PF-U000691,2024-10-24,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Bank_Partnership,Kotak Mahindra Bank,Pending,0.151
+PF-U000692,2025-11-07,Bihar,Patna,Tier2/3,35-44,Female,Android,Bank_Partnership,SBI,Verified,0.641
+PF-U000693,2024-09-16,Tamil Nadu,Chennai,Metro,25-34,Female,Android,Organic,Axis Bank,Verified,1.532
+PF-U000694,2024-11-23,Karnataka,Bengaluru,Metro,35-44,Female,iOS,Referral,SBI,Verified,0.279
+PF-U000695,2025-11-13,Madhya Pradesh,Indore,Tier2/3,18-24,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.746
+PF-U000696,2025-04-09,Other,Other City,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,1.036
+PF-U000697,2025-08-13,Telangana,Hyderabad,Metro,35-44,Male,Android,Paid_Ads,ICICI Bank,Verified,1.864
+PF-U000698,2025-05-16,Chhattisgarh,Raipur,Tier2/3,25-34,Female,Android,Social_Media,SBI,Verified,4.409
+PF-U000699,2025-06-23,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,HDFC Bank,Verified,0.695
+PF-U000700,2024-11-04,Madhya Pradesh,Indore,Tier2/3,35-44,Female,iOS,Referral,SBI,Verified,0.36
+PF-U000701,2024-09-21,Gujarat,Ahmedabad,Tier2/3,35-44,Male,Android,Organic,SBI,Pending,0.577
+PF-U000702,2024-11-21,Karnataka,Bengaluru,Metro,25-34,Female,Android,Bank_Partnership,Canara Bank,Verified,1.467
+PF-U000703,2024-07-12,Gujarat,Ahmedabad,Tier2/3,18-24,Male,iOS,Organic,Kotak Mahindra Bank,Verified,1.714
+PF-U000704,2025-10-26,Maharashtra,Mumbai,Metro,25-34,Female,Android,Bank_Partnership,ICICI Bank,Verified,0.918
+PF-U000705,2024-10-23,Rajasthan,Jaipur,Tier2/3,55+,Female,Android,Social_Media,Canara Bank,Verified,0.84
+PF-U000706,2025-04-29,Andhra Pradesh,Vijayawada,Tier2/3,55+,Female,Android,Referral,HDFC Bank,Verified,1.099
+PF-U000707,2025-09-10,Bihar,Patna,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,1.129
+PF-U000708,2025-09-06,Chhattisgarh,Raipur,Tier2/3,18-24,Male,Android,Organic,Punjab National Bank,Verified,0.97
+PF-U000709,2025-02-09,Delhi,New Delhi,Metro,45-54,Male,Android,Paid_Ads,Bank of Baroda,Verified,1.132
+PF-U000710,2025-03-06,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,2.49
+PF-U000711,2025-12-29,Kerala,Kochi,Tier2/3,25-34,Male,Android,Referral,Bank of Baroda,Verified,1.573
+PF-U000712,2025-07-05,Odisha,Bhubaneswar,Tier2/3,35-44,Female,iOS,Paid_Ads,HDFC Bank,Verified,2.285
+PF-U000713,2025-09-23,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Organic,ICICI Bank,Verified,1.571
+PF-U000714,2025-11-10,Maharashtra,Mumbai,Metro,25-34,Female,Android,Social_Media,HDFC Bank,Verified,1.053
+PF-U000715,2025-09-08,Haryana,Gurugram,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,2.585
+PF-U000716,2024-08-07,Odisha,Bhubaneswar,Tier2/3,35-44,Male,iOS,Organic,Union Bank of India,Verified,0.378
+PF-U000717,2025-04-29,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Bank_Partnership,SBI,Verified,3.833
+PF-U000718,2024-05-23,Chhattisgarh,Raipur,Tier2/3,35-44,Male,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,1.541
+PF-U000719,2025-06-23,Bihar,Patna,Tier2/3,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.433
+PF-U000720,2025-12-08,Tamil Nadu,Chennai,Metro,18-24,Male,Android,Referral,Union Bank of India,Verified,0.223
+PF-U000721,2025-03-29,Tamil Nadu,Chennai,Metro,18-24,Female,Android,Referral,SBI,Verified,0.989
+PF-U000722,2025-02-06,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Canara Bank,Verified,0.858
+PF-U000723,2024-03-08,Delhi,New Delhi,Metro,25-34,Male,Android,Paid_Ads,Axis Bank,Verified,1.004
+PF-U000724,2025-12-10,Haryana,Gurugram,Tier2/3,18-24,Male,iOS,Referral,HDFC Bank,Verified,0.415
+PF-U000725,2024-05-24,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,iOS,Referral,Punjab National Bank,Verified,0.883
+PF-U000726,2024-03-15,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,Kotak Mahindra Bank,Verified,1.118
+PF-U000727,2024-09-25,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,SBI,Verified,1.133
+PF-U000728,2024-04-14,Karnataka,Bengaluru,Metro,35-44,Male,iOS,Paid_Ads,Punjab National Bank,Verified,1.398
+PF-U000729,2025-02-20,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Referral,SBI,Verified,1.4
+PF-U000730,2025-03-31,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Paid_Ads,Canara Bank,Verified,1.218
+PF-U000731,2024-11-14,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Organic,Axis Bank,Verified,0.417
+PF-U000732,2024-03-28,Uttar Pradesh,Lucknow,Tier2/3,45-54,Female,Android,Organic,HDFC Bank,Verified,0.626
+PF-U000733,2024-06-01,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Male,iOS,Referral,Kotak Mahindra Bank,Verified,0.833
+PF-U000734,2025-01-04,Delhi,New Delhi,Metro,55+,Male,Android,Organic,Bank of Baroda,Pending,0.239
+PF-U000735,2024-04-08,Telangana,Hyderabad,Metro,25-34,Male,Android,Paid_Ads,ICICI Bank,Verified,0.561
+PF-U000736,2025-07-19,Haryana,Gurugram,Tier2/3,18-24,Male,Android,Organic,Canara Bank,Verified,0.957
+PF-U000737,2024-08-25,Delhi,New Delhi,Metro,35-44,Female,Android,Paid_Ads,IndusInd Bank,Verified,1.294
+PF-U000738,2024-11-06,Maharashtra,Mumbai,Metro,25-34,Female,Android,Referral,SBI,Verified,2.722
+PF-U000739,2025-01-10,Assam,Guwahati,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,0.674
+PF-U000740,2025-01-26,Telangana,Hyderabad,Metro,35-44,Male,Android,Organic,ICICI Bank,Verified,1.158
+PF-U000741,2024-01-08,Assam,Guwahati,Tier2/3,45-54,Male,Android,Bank_Partnership,ICICI Bank,Verified,0.753
+PF-U000742,2024-06-02,Odisha,Bhubaneswar,Tier2/3,25-34,Female,iOS,Bank_Partnership,SBI,Verified,2.235
+PF-U000743,2025-10-19,Maharashtra,Mumbai,Metro,25-34,Female,Android,Organic,HDFC Bank,Verified,1.479
+PF-U000744,2024-01-07,Madhya Pradesh,Indore,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,0.421
+PF-U000745,2025-03-26,Maharashtra,Mumbai,Metro,35-44,Male,Android,Paid_Ads,SBI,Verified,1.186
+PF-U000746,2025-03-14,Maharashtra,Mumbai,Metro,35-44,Male,Android,Organic,Axis Bank,Verified,3.656
+PF-U000747,2024-11-29,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,iOS,Referral,SBI,Verified,1.009
+PF-U000748,2025-02-04,Chhattisgarh,Raipur,Tier2/3,25-34,Male,Android,Bank_Partnership,HDFC Bank,Verified,4.156
+PF-U000749,2025-09-04,Uttar Pradesh,Lucknow,Tier2/3,18-24,Female,iOS,Referral,HDFC Bank,Verified,0.521
+PF-U000750,2025-10-08,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,iOS,Bank_Partnership,Axis Bank,Verified,3.478
+PF-U000751,2024-10-06,West Bengal,Kolkata,Tier2/3,18-24,Female,Android,Referral,Punjab National Bank,Verified,1.497
+PF-U000752,2024-11-21,Maharashtra,Mumbai,Metro,25-34,Male,Android,Bank_Partnership,SBI,Verified,1.393
+PF-U000753,2024-09-22,Karnataka,Bengaluru,Metro,35-44,Female,iOS,Referral,Punjab National Bank,Verified,1.293
+PF-U000754,2025-03-08,Delhi,New Delhi,Metro,45-54,Female,Android,Referral,SBI,Pending,0.159
+PF-U000755,2025-07-10,Maharashtra,Mumbai,Metro,35-44,Male,Android,Organic,IndusInd Bank,Verified,1.128
+PF-U000756,2024-09-11,Bihar,Patna,Tier2/3,18-24,Female,Android,Social_Media,Canara Bank,Verified,0.41
+PF-U000757,2024-11-27,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Organic,SBI,Verified,0.998
+PF-U000758,2025-11-25,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Bank_Partnership,Union Bank of India,Verified,0.935
+PF-U000759,2024-03-25,Bihar,Patna,Tier2/3,35-44,Other,iOS,Referral,ICICI Bank,Verified,0.53
+PF-U000760,2025-02-24,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,iOS,Referral,SBI,Verified,1.834
+PF-U000761,2025-07-27,Uttarakhand,Dehradun,Tier2/3,25-34,Male,Android,Paid_Ads,HDFC Bank,Verified,0.964
+PF-U000762,2024-07-07,Bihar,Patna,Tier2/3,45-54,Female,Android,Organic,SBI,Verified,0.835
+PF-U000763,2024-03-23,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,Canara Bank,Verified,1.548
+PF-U000764,2024-06-26,Uttar Pradesh,Lucknow,Tier2/3,18-24,Female,Android,Bank_Partnership,SBI,Pending,0.337
+PF-U000765,2025-11-19,Delhi,New Delhi,Metro,25-34,Female,Android,Organic,SBI,Verified,1.716
+PF-U000766,2024-01-26,Uttar Pradesh,Lucknow,Tier2/3,45-54,Female,Android,Referral,Bank of Baroda,Verified,0.633
+PF-U000767,2024-08-09,Delhi,New Delhi,Metro,25-34,Male,Android,Organic,Canara Bank,Verified,0.914
+PF-U000768,2024-03-02,Telangana,Hyderabad,Metro,25-34,Male,Android,Organic,ICICI Bank,Verified,1.04
+PF-U000769,2024-05-31,Bihar,Patna,Tier2/3,18-24,Male,Android,Bank_Partnership,Axis Bank,Verified,2.18
+PF-U000770,2025-06-03,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,0.389
+PF-U000771,2024-09-22,Bihar,Patna,Tier2/3,25-34,Male,iOS,Organic,ICICI Bank,Verified,0.443
+PF-U000772,2025-05-03,Tamil Nadu,Chennai,Metro,45-54,Male,Android,Organic,ICICI Bank,Verified,1.756
+PF-U000773,2025-05-16,West Bengal,Kolkata,Tier2/3,25-34,Male,iOS,Social_Media,Union Bank of India,Verified,0.757
+PF-U000774,2025-10-12,Odisha,Bhubaneswar,Tier2/3,45-54,Female,Android,Paid_Ads,HDFC Bank,Verified,0.978
+PF-U000775,2024-01-16,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Bank_Partnership,Bank of Baroda,Verified,0.838
+PF-U000776,2025-10-14,Uttar Pradesh,Lucknow,Tier2/3,18-24,Female,iOS,Referral,Axis Bank,Pending,0.279
+PF-U000777,2025-06-03,Bihar,Patna,Tier2/3,45-54,Male,Android,Referral,SBI,Verified,0.779
+PF-U000778,2024-07-18,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Paid_Ads,Axis Bank,Verified,1.192
+PF-U000779,2025-08-31,Odisha,Bhubaneswar,Tier2/3,35-44,Female,Android,Paid_Ads,SBI,Verified,1.101
+PF-U000780,2025-10-15,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Organic,Axis Bank,Verified,2.284
+PF-U000781,2024-10-01,Andhra Pradesh,Vijayawada,Tier2/3,18-24,Female,Android,Referral,SBI,Verified,0.388
+PF-U000782,2025-11-19,Maharashtra,Mumbai,Metro,45-54,Female,Android,Paid_Ads,SBI,Verified,1.429
+PF-U000783,2025-02-20,Haryana,Gurugram,Tier2/3,18-24,Male,Android,Organic,HDFC Bank,Pending,0.19
+PF-U000784,2025-05-24,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,iOS,Organic,HDFC Bank,Verified,0.791
+PF-U000785,2025-12-23,Odisha,Bhubaneswar,Tier2/3,45-54,Male,iOS,Bank_Partnership,ICICI Bank,Verified,1.182
+PF-U000786,2024-12-19,Uttarakhand,Dehradun,Tier2/3,35-44,Male,Android,Organic,ICICI Bank,Verified,0.385
+PF-U000787,2025-09-22,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Social_Media,ICICI Bank,Verified,3.464
+PF-U000788,2024-11-18,Bihar,Patna,Tier2/3,18-24,Female,Android,Organic,SBI,Pending,0.384
+PF-U000789,2025-09-14,Chhattisgarh,Raipur,Tier2/3,18-24,Female,Android,Social_Media,SBI,Verified,0.714
+PF-U000790,2025-05-22,Delhi,New Delhi,Metro,18-24,Male,Android,Referral,SBI,Verified,1.808
+PF-U000791,2024-09-01,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,2.252
+PF-U000792,2025-01-24,Karnataka,Bengaluru,Metro,18-24,Male,Android,Social_Media,SBI,Verified,0.908
+PF-U000793,2024-11-18,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Social_Media,Kotak Mahindra Bank,Verified,0.901
+PF-U000794,2024-04-28,Tamil Nadu,Chennai,Metro,55+,Male,Android,Paid_Ads,HDFC Bank,Verified,0.468
+PF-U000795,2024-02-29,Andhra Pradesh,Vijayawada,Tier2/3,45-54,Male,Android,Social_Media,Axis Bank,Verified,1.476
+PF-U000796,2024-12-08,Haryana,Gurugram,Tier2/3,18-24,Female,Android,Organic,SBI,Verified,2.263
+PF-U000797,2024-02-13,Maharashtra,Mumbai,Metro,25-34,Male,Android,Organic,IndusInd Bank,Verified,0.777
+PF-U000798,2024-07-21,Madhya Pradesh,Indore,Tier2/3,45-54,Female,Android,Bank_Partnership,SBI,Verified,1.029
+PF-U000799,2025-08-04,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,SBI,Verified,0.773
+PF-U000800,2025-07-25,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Organic,ICICI Bank,Verified,0.309
+PF-U000801,2025-08-11,Telangana,Hyderabad,Metro,25-34,Female,Android,Bank_Partnership,SBI,Verified,0.748
+PF-U000802,2024-11-17,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Organic,SBI,Verified,2.159
+PF-U000803,2025-11-03,Odisha,Bhubaneswar,Tier2/3,35-44,Female,Android,Bank_Partnership,HDFC Bank,Verified,2.226
+PF-U000804,2025-05-18,Maharashtra,Mumbai,Metro,18-24,Female,Android,Referral,ICICI Bank,Verified,1.449
+PF-U000805,2024-06-15,Maharashtra,Mumbai,Metro,55+,Male,Android,Organic,SBI,Verified,1.233
+PF-U000806,2024-07-01,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,SBI,Verified,0.97
+PF-U000807,2025-07-16,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,iOS,Bank_Partnership,Canara Bank,Verified,2.103
+PF-U000808,2024-07-27,Other,Other City,Tier2/3,35-44,Male,Android,Bank_Partnership,SBI,Verified,1.802
+PF-U000809,2025-03-26,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,IndusInd Bank,Pending,0.322
+PF-U000810,2025-12-27,Bihar,Patna,Tier2/3,35-44,Other,Android,Organic,SBI,Verified,0.662
+PF-U000811,2024-01-15,Bihar,Patna,Tier2/3,35-44,Male,iOS,Organic,ICICI Bank,Verified,0.285
+PF-U000812,2024-02-09,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Bank_Partnership,SBI,Verified,1.35
+PF-U000813,2025-12-28,Karnataka,Bengaluru,Metro,45-54,Female,Android,Referral,SBI,Verified,1.074
+PF-U000814,2025-05-13,Assam,Guwahati,Tier2/3,18-24,Male,Android,Organic,SBI,Pending,0.354
+PF-U000815,2024-06-16,Delhi,New Delhi,Metro,25-34,Male,Android,Organic,SBI,Verified,1.15
+PF-U000816,2025-11-07,West Bengal,Kolkata,Tier2/3,25-34,Female,Android,Social_Media,Bank of Baroda,Verified,0.787
+PF-U000817,2025-10-29,Karnataka,Bengaluru,Metro,18-24,Female,Android,Bank_Partnership,SBI,Pending,0.112
+PF-U000818,2025-04-13,Madhya Pradesh,Indore,Tier2/3,55+,Male,Android,Paid_Ads,SBI,Verified,0.679
+PF-U000819,2025-06-04,Tamil Nadu,Chennai,Metro,45-54,Female,Android,Social_Media,HDFC Bank,Verified,1.121
+PF-U000820,2024-10-16,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,1.352
+PF-U000821,2024-03-27,Gujarat,Ahmedabad,Tier2/3,18-24,Female,Android,Referral,Bank of Baroda,Verified,1.116
+PF-U000822,2025-05-19,Delhi,New Delhi,Metro,25-34,Female,Android,Organic,Canara Bank,Verified,1.39
+PF-U000823,2024-11-01,Chhattisgarh,Raipur,Tier2/3,35-44,Female,Android,Referral,Bank of Baroda,Verified,0.98
+PF-U000824,2025-06-29,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Female,Android,Organic,Axis Bank,Verified,1.207
+PF-U000825,2025-10-05,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,0.471
+PF-U000826,2024-02-11,Bihar,Patna,Tier2/3,25-34,Male,iOS,Organic,Canara Bank,Verified,1.692
+PF-U000827,2025-05-19,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Organic,Axis Bank,Verified,0.321
+PF-U000828,2024-09-13,Odisha,Bhubaneswar,Tier2/3,25-34,Male,iOS,Organic,SBI,Verified,0.954
+PF-U000829,2025-10-25,Madhya Pradesh,Indore,Tier2/3,25-34,Female,iOS,Paid_Ads,ICICI Bank,Verified,0.499
+PF-U000830,2024-10-01,Karnataka,Bengaluru,Metro,45-54,Female,Android,Bank_Partnership,HDFC Bank,Verified,4.008
+PF-U000831,2025-05-29,Madhya Pradesh,Indore,Tier2/3,25-34,Male,iOS,Referral,IndusInd Bank,Verified,1.24
+PF-U000832,2025-04-24,Karnataka,Bengaluru,Metro,35-44,Male,Android,Referral,SBI,Verified,1.014
+PF-U000833,2025-01-12,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Bank_Partnership,Union Bank of India,Pending,0.133
+PF-U000834,2025-07-07,Karnataka,Bengaluru,Metro,55+,Male,Android,Organic,Axis Bank,Verified,3.601
+PF-U000835,2025-08-04,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Referral,SBI,Verified,0.182
+PF-U000836,2025-05-02,Andhra Pradesh,Vijayawada,Tier2/3,45-54,Male,Android,Paid_Ads,HDFC Bank,Verified,1.308
+PF-U000837,2025-08-22,Karnataka,Bengaluru,Metro,18-24,Male,Android,Paid_Ads,SBI,Verified,0.712
+PF-U000838,2025-12-23,West Bengal,Kolkata,Tier2/3,45-54,Female,Android,Referral,HDFC Bank,Verified,0.843
+PF-U000839,2025-01-27,Maharashtra,Mumbai,Metro,18-24,Male,Android,Bank_Partnership,SBI,Verified,0.367
+PF-U000840,2025-03-30,Odisha,Bhubaneswar,Tier2/3,18-24,Female,Android,Organic,ICICI Bank,Pending,0.532
+PF-U000841,2024-02-01,Rajasthan,Jaipur,Tier2/3,18-24,Male,Android,Organic,Bank of Baroda,Verified,2.173
+PF-U000842,2025-09-13,Telangana,Hyderabad,Metro,25-34,Male,Android,Referral,Union Bank of India,Verified,1.466
+PF-U000843,2025-04-03,Uttar Pradesh,Lucknow,Tier2/3,35-44,Male,Android,Referral,SBI,Verified,0.731
+PF-U000844,2025-01-20,Madhya Pradesh,Indore,Tier2/3,18-24,Male,iOS,Paid_Ads,ICICI Bank,Verified,0.882
+PF-U000845,2024-05-15,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Organic,Axis Bank,Verified,0.203
+PF-U000846,2025-11-03,Andhra Pradesh,Vijayawada,Tier2/3,55+,Male,Android,Paid_Ads,Punjab National Bank,Verified,2.676
+PF-U000847,2025-01-11,Maharashtra,Mumbai,Metro,35-44,Male,Android,Social_Media,Union Bank of India,Verified,1.71
+PF-U000848,2025-07-10,Karnataka,Bengaluru,Metro,35-44,Female,iOS,Bank_Partnership,SBI,Verified,1.809
+PF-U000849,2024-07-06,Chhattisgarh,Raipur,Tier2/3,18-24,Female,Android,Organic,HDFC Bank,Pending,0.618
+PF-U000850,2025-12-11,Karnataka,Bengaluru,Metro,25-34,Male,Android,Bank_Partnership,Axis Bank,Verified,0.516
+PF-U000851,2024-08-01,Maharashtra,Mumbai,Metro,35-44,Male,Android,Paid_Ads,IndusInd Bank,Verified,2.406
+PF-U000852,2024-08-19,Karnataka,Bengaluru,Metro,25-34,Female,Android,Referral,Bank of Baroda,Verified,0.426
+PF-U000853,2025-10-17,Karnataka,Bengaluru,Metro,25-34,Male,Android,Social_Media,HDFC Bank,Verified,0.119
+PF-U000854,2025-11-15,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,SBI,Verified,0.406
+PF-U000855,2024-08-29,Madhya Pradesh,Indore,Tier2/3,45-54,Female,Android,Organic,Canara Bank,Verified,2.406
+PF-U000856,2025-03-02,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,0.842
+PF-U000857,2025-08-08,Rajasthan,Jaipur,Tier2/3,45-54,Male,Android,Organic,HDFC Bank,Verified,0.709
+PF-U000858,2025-10-28,Delhi,New Delhi,Metro,18-24,Male,Android,Paid_Ads,Bank of Baroda,Verified,1.686
+PF-U000859,2024-12-31,Tamil Nadu,Chennai,Metro,45-54,Male,Android,Organic,SBI,Verified,0.924
+PF-U000860,2025-04-01,Uttar Pradesh,Lucknow,Tier2/3,25-34,Male,Android,Referral,ICICI Bank,Pending,1.223
+PF-U000861,2025-08-13,Karnataka,Bengaluru,Metro,35-44,Male,Android,Paid_Ads,SBI,Verified,0.685
+PF-U000862,2025-08-07,Haryana,Gurugram,Tier2/3,35-44,Male,Android,Organic,Kotak Mahindra Bank,Pending,0.215
+PF-U000863,2025-09-05,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Organic,Bank of Baroda,Verified,1.18
+PF-U000864,2025-05-04,Gujarat,Ahmedabad,Tier2/3,25-34,Male,Android,Paid_Ads,Punjab National Bank,Verified,1.155
+PF-U000865,2024-05-25,Karnataka,Bengaluru,Metro,45-54,Male,Android,Bank_Partnership,Bank of Baroda,Verified,0.799
+PF-U000866,2025-11-11,Madhya Pradesh,Indore,Tier2/3,25-34,Other,iOS,Organic,Axis Bank,Verified,6.63
+PF-U000867,2025-10-21,Maharashtra,Mumbai,Metro,18-24,Male,Android,Paid_Ads,SBI,Pending,0.291
+PF-U000868,2025-09-14,Maharashtra,Mumbai,Metro,35-44,Female,Android,Bank_Partnership,SBI,Verified,0.548
+PF-U000869,2024-05-20,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Paid_Ads,ICICI Bank,Verified,1.067
+PF-U000870,2024-08-23,Haryana,Gurugram,Tier2/3,35-44,Male,Android,Organic,SBI,Verified,0.285
+PF-U000871,2025-08-14,Telangana,Hyderabad,Metro,25-34,Female,Android,Organic,HDFC Bank,Verified,0.565
+PF-U000872,2024-02-19,Tamil Nadu,Chennai,Metro,18-24,Male,iOS,Social_Media,HDFC Bank,Verified,0.921
+PF-U000873,2025-12-21,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Referral,Kotak Mahindra Bank,Verified,1.04
+PF-U000874,2024-12-30,Haryana,Gurugram,Tier2/3,35-44,Male,Android,Organic,ICICI Bank,Verified,0.261
+PF-U000875,2025-07-31,Delhi,New Delhi,Metro,25-34,Male,iOS,Referral,ICICI Bank,Verified,0.605
+PF-U000876,2025-11-02,Gujarat,Ahmedabad,Tier2/3,25-34,Other,iOS,Bank_Partnership,Union Bank of India,Verified,0.838
+PF-U000877,2025-01-11,Bihar,Patna,Tier2/3,35-44,Female,Android,Organic,Kotak Mahindra Bank,Verified,1.512
+PF-U000878,2024-11-19,Kerala,Kochi,Tier2/3,25-34,Male,Android,Bank_Partnership,ICICI Bank,Verified,1.47
+PF-U000879,2025-05-27,Uttar Pradesh,Lucknow,Tier2/3,18-24,Female,Android,Bank_Partnership,SBI,Verified,0.761
+PF-U000880,2025-05-10,Bihar,Patna,Tier2/3,35-44,Male,iOS,Organic,Canara Bank,Verified,1.658
+PF-U000881,2025-01-21,Madhya Pradesh,Indore,Tier2/3,45-54,Female,iOS,Referral,Bank of Baroda,Verified,1.743
+PF-U000882,2025-05-23,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Referral,Axis Bank,Verified,0.996
+PF-U000883,2025-11-27,Delhi,New Delhi,Metro,18-24,Female,Android,Social_Media,ICICI Bank,Verified,0.922
+PF-U000884,2025-02-28,Karnataka,Bengaluru,Metro,18-24,Female,Android,Bank_Partnership,SBI,Verified,0.808
+PF-U000885,2024-08-16,Madhya Pradesh,Indore,Tier2/3,18-24,Male,iOS,Paid_Ads,ICICI Bank,Verified,0.331
+PF-U000886,2024-12-30,Gujarat,Ahmedabad,Tier2/3,25-34,Male,Android,Referral,IndusInd Bank,Verified,0.835
+PF-U000887,2025-01-10,Delhi,New Delhi,Metro,25-34,Male,Android,Referral,ICICI Bank,Verified,1.44
+PF-U000888,2024-06-20,Karnataka,Bengaluru,Metro,55+,Female,Android,Organic,SBI,Verified,2.935
+PF-U000889,2024-07-18,Gujarat,Ahmedabad,Tier2/3,45-54,Female,Android,Referral,Punjab National Bank,Verified,0.92
+PF-U000890,2025-07-11,West Bengal,Kolkata,Tier2/3,25-34,Male,iOS,Social_Media,Canara Bank,Verified,1.337
+PF-U000891,2024-12-03,Bihar,Patna,Tier2/3,45-54,Female,iOS,Organic,Kotak Mahindra Bank,Verified,2.196
+PF-U000892,2025-12-08,Maharashtra,Mumbai,Metro,18-24,Male,Android,Bank_Partnership,HDFC Bank,Verified,0.877
+PF-U000893,2024-09-23,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Organic,ICICI Bank,Verified,0.532
+PF-U000894,2024-05-20,West Bengal,Kolkata,Tier2/3,25-34,Female,Android,Organic,Axis Bank,Verified,0.697
+PF-U000895,2025-08-20,Assam,Guwahati,Tier2/3,25-34,Male,Android,Paid_Ads,SBI,Verified,1.034
+PF-U000896,2025-10-29,Other,Other City,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,0.723
+PF-U000897,2024-10-20,Delhi,New Delhi,Metro,25-34,Female,Android,Organic,HDFC Bank,Verified,0.423
+PF-U000898,2024-08-21,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,iOS,Referral,ICICI Bank,Verified,1.453
+PF-U000899,2024-08-07,Karnataka,Bengaluru,Metro,25-34,Female,iOS,Referral,Punjab National Bank,Verified,1.588
+PF-U000900,2025-04-04,Odisha,Bhubaneswar,Tier2/3,35-44,Male,iOS,Organic,Axis Bank,Pending,0.247
+PF-U000901,2025-03-01,Madhya Pradesh,Indore,Tier2/3,18-24,Female,Android,Paid_Ads,Union Bank of India,Verified,1.549
+PF-U000902,2024-10-05,West Bengal,Kolkata,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,2.36
+PF-U000903,2024-03-21,Kerala,Kochi,Tier2/3,35-44,Female,iOS,Social_Media,ICICI Bank,Verified,0.649
+PF-U000904,2025-03-09,Karnataka,Bengaluru,Metro,25-34,Female,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,0.917
+PF-U000905,2025-12-10,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,Android,Organic,ICICI Bank,Verified,1.402
+PF-U000906,2025-06-22,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,2.657
+PF-U000907,2025-03-18,Maharashtra,Mumbai,Metro,25-34,Male,Android,Paid_Ads,Canara Bank,Verified,1.101
+PF-U000908,2024-05-31,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,HDFC Bank,Verified,1.199
+PF-U000909,2024-09-30,Odisha,Bhubaneswar,Tier2/3,35-44,Female,iOS,Bank_Partnership,ICICI Bank,Verified,2.633
+PF-U000910,2024-11-01,Karnataka,Bengaluru,Metro,55+,Female,Android,Referral,SBI,Verified,1.392
+PF-U000911,2025-08-26,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Organic,Kotak Mahindra Bank,Verified,6.427
+PF-U000912,2025-10-27,Uttarakhand,Dehradun,Tier2/3,25-34,Other,Android,Social_Media,ICICI Bank,Verified,2.35
+PF-U000913,2025-11-09,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Social_Media,SBI,Verified,1.094
+PF-U000914,2025-12-23,Karnataka,Bengaluru,Metro,25-34,Female,Android,Paid_Ads,IndusInd Bank,Verified,0.793
+PF-U000915,2025-12-22,Haryana,Gurugram,Tier2/3,25-34,Male,Android,Referral,Canara Bank,Verified,0.731
+PF-U000916,2025-12-07,Karnataka,Bengaluru,Metro,45-54,Female,Android,Paid_Ads,SBI,Verified,2.299
+PF-U000917,2024-04-21,Bihar,Patna,Tier2/3,18-24,Female,Android,Referral,ICICI Bank,Verified,2.083
+PF-U000918,2024-06-26,Kerala,Kochi,Tier2/3,55+,Female,Android,Organic,SBI,Verified,1.063
+PF-U000919,2024-11-08,Tamil Nadu,Chennai,Metro,35-44,Male,Android,Social_Media,Punjab National Bank,Verified,0.826
+PF-U000920,2025-04-23,Maharashtra,Mumbai,Metro,35-44,Male,Android,Referral,Kotak Mahindra Bank,Verified,0.709
+PF-U000921,2024-05-18,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Social_Media,Axis Bank,Verified,2.497
+PF-U000922,2025-10-10,Madhya Pradesh,Indore,Tier2/3,18-24,Male,Android,Organic,Bank of Baroda,Verified,1.428
+PF-U000923,2025-06-01,Rajasthan,Jaipur,Tier2/3,45-54,Female,iOS,Organic,IndusInd Bank,Verified,1.969
+PF-U000924,2025-04-17,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Referral,Axis Bank,Verified,1.123
+PF-U000925,2024-07-21,West Bengal,Kolkata,Tier2/3,25-34,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,0.486
+PF-U000926,2024-10-01,Karnataka,Bengaluru,Metro,18-24,Male,Android,Paid_Ads,Kotak Mahindra Bank,Verified,0.276
+PF-U000927,2024-07-16,Bihar,Patna,Tier2/3,25-34,Male,Android,Organic,SBI,Verified,0.343
+PF-U000928,2025-10-13,Karnataka,Bengaluru,Metro,25-34,Male,Android,Social_Media,ICICI Bank,Verified,0.626
+PF-U000929,2025-05-12,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Organic,Bank of Baroda,Verified,0.496
+PF-U000930,2025-08-09,Odisha,Bhubaneswar,Tier2/3,25-34,Female,Android,Referral,HDFC Bank,Verified,0.854
+PF-U000931,2024-11-02,Maharashtra,Mumbai,Metro,18-24,Female,Android,Paid_Ads,Axis Bank,Verified,0.853
+PF-U000932,2024-12-26,Bihar,Patna,Tier2/3,45-54,Female,Android,Paid_Ads,ICICI Bank,Verified,0.699
+PF-U000933,2025-01-18,Madhya Pradesh,Indore,Tier2/3,35-44,Male,Android,Organic,Punjab National Bank,Verified,0.266
+PF-U000934,2025-08-23,Karnataka,Bengaluru,Metro,45-54,Male,Android,Paid_Ads,IndusInd Bank,Verified,1.4
+PF-U000935,2025-08-30,Telangana,Hyderabad,Metro,18-24,Male,iOS,Organic,SBI,Pending,0.256
+PF-U000936,2024-08-25,Haryana,Gurugram,Tier2/3,45-54,Male,Android,Organic,HDFC Bank,Verified,1.328
+PF-U000937,2025-12-01,Odisha,Bhubaneswar,Tier2/3,25-34,Male,Android,Bank_Partnership,ICICI Bank,Verified,0.58
+PF-U000938,2024-06-10,Rajasthan,Jaipur,Tier2/3,35-44,Female,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,0.439
+PF-U000939,2025-11-06,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Paid_Ads,ICICI Bank,Verified,1.339
+PF-U000940,2024-05-21,Madhya Pradesh,Indore,Tier2/3,45-54,Male,iOS,Paid_Ads,ICICI Bank,Verified,0.255
+PF-U000941,2024-10-09,Odisha,Bhubaneswar,Tier2/3,18-24,Male,Android,Paid_Ads,Axis Bank,Verified,1.364
+PF-U000942,2025-10-10,Karnataka,Bengaluru,Metro,45-54,Male,Android,Organic,SBI,Verified,0.815
+PF-U000943,2024-08-02,Bihar,Patna,Tier2/3,45-54,Female,Android,Referral,HDFC Bank,Verified,0.701
+PF-U000944,2025-01-24,Uttar Pradesh,Lucknow,Tier2/3,35-44,Female,Android,Referral,SBI,Verified,0.535
+PF-U000945,2025-02-17,Karnataka,Bengaluru,Metro,25-34,Male,Android,Bank_Partnership,IndusInd Bank,Verified,0.334
+PF-U000946,2024-09-24,Tamil Nadu,Chennai,Metro,18-24,Male,Android,Paid_Ads,Union Bank of India,Verified,1.263
+PF-U000947,2025-07-26,Karnataka,Bengaluru,Metro,18-24,Male,Android,Referral,SBI,Verified,2.019
+PF-U000948,2025-10-13,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Organic,Punjab National Bank,Pending,0.275
+PF-U000949,2025-10-26,Madhya Pradesh,Indore,Tier2/3,35-44,Male,iOS,Paid_Ads,ICICI Bank,Verified,3.358
+PF-U000950,2024-12-03,Karnataka,Bengaluru,Metro,45-54,Male,Android,Social_Media,IndusInd Bank,Verified,2.664
+PF-U000951,2025-04-10,Bihar,Patna,Tier2/3,18-24,Female,iOS,Bank_Partnership,SBI,Verified,1.67
+PF-U000952,2024-09-27,Madhya Pradesh,Indore,Tier2/3,45-54,Female,Android,Referral,SBI,Verified,0.459
+PF-U000953,2024-09-24,Karnataka,Bengaluru,Metro,25-34,Other,Android,Organic,Punjab National Bank,Verified,0.355
+PF-U000954,2024-07-17,Karnataka,Bengaluru,Metro,25-34,Male,Android,Paid_Ads,Bank of Baroda,Pending,0.231
+PF-U000955,2025-11-30,Karnataka,Bengaluru,Metro,25-34,Female,Android,Referral,HDFC Bank,Verified,1.404
+PF-U000956,2025-11-02,Uttar Pradesh,Lucknow,Tier2/3,18-24,Female,Android,Bank_Partnership,Bank of Baroda,Verified,2.407
+PF-U000957,2025-09-02,Haryana,Gurugram,Tier2/3,45-54,Male,Android,Bank_Partnership,Axis Bank,Verified,1.43
+PF-U000958,2025-04-01,Tamil Nadu,Chennai,Metro,25-34,Male,Android,Organic,Union Bank of India,Verified,2.347
+PF-U000959,2025-03-15,Maharashtra,Mumbai,Metro,18-24,Female,Android,Referral,IndusInd Bank,Verified,0.948
+PF-U000960,2025-04-09,Delhi,New Delhi,Metro,25-34,Male,Android,Organic,HDFC Bank,Verified,1.035
+PF-U000961,2025-04-13,Other,Other City,Tier2/3,25-34,Female,Android,Social_Media,HDFC Bank,Verified,1.329
+PF-U000962,2025-02-07,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,Android,Organic,SBI,Verified,1.719
+PF-U000963,2024-06-20,Rajasthan,Jaipur,Tier2/3,25-34,Female,Android,Social_Media,SBI,Pending,0.278
+PF-U000964,2024-06-15,Tamil Nadu,Chennai,Metro,35-44,Male,Android,Bank_Partnership,Kotak Mahindra Bank,Verified,0.785
+PF-U000965,2025-12-06,Karnataka,Bengaluru,Metro,25-34,Male,Android,Organic,Punjab National Bank,Verified,1.61
+PF-U000966,2025-03-10,Madhya Pradesh,Indore,Tier2/3,25-34,Female,Android,Referral,ICICI Bank,Verified,1.101
+PF-U000967,2025-12-07,Chhattisgarh,Raipur,Tier2/3,25-34,Male,Android,Referral,SBI,Verified,2.249
+PF-U000968,2024-07-19,Karnataka,Bengaluru,Metro,25-34,Female,iOS,Organic,Axis Bank,Verified,3.626
+PF-U000969,2025-04-24,Karnataka,Bengaluru,Metro,45-54,Male,iOS,Bank_Partnership,HDFC Bank,Verified,1.645
+PF-U000970,2024-08-25,Bihar,Patna,Tier2/3,18-24,Male,iOS,Referral,HDFC Bank,Verified,0.817
+PF-U000971,2024-10-01,Karnataka,Bengaluru,Metro,18-24,Male,iOS,Paid_Ads,IndusInd Bank,Verified,3.107
+PF-U000972,2024-02-29,Karnataka,Bengaluru,Metro,25-34,Male,iOS,Social_Media,Union Bank of India,Verified,1.172
+PF-U000973,2024-06-08,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Male,Android,Referral,Bank of Baroda,Verified,0.946
+PF-U000974,2025-11-18,Gujarat,Ahmedabad,Tier2/3,18-24,Male,iOS,Organic,Axis Bank,Verified,0.545
+PF-U000975,2024-11-21,Bihar,Patna,Tier2/3,45-54,Female,iOS,Organic,ICICI Bank,Verified,1.528
+PF-U000976,2025-05-27,Haryana,Gurugram,Tier2/3,25-34,Female,Android,Organic,SBI,Pending,0.237
+PF-U000977,2025-02-27,Other,Other City,Tier2/3,25-34,Female,iOS,Social_Media,HDFC Bank,Verified,0.344
+PF-U000978,2025-01-15,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Social_Media,ICICI Bank,Verified,1.263
+PF-U000979,2025-04-10,Other,Other City,Tier2/3,35-44,Male,Android,Referral,HDFC Bank,Verified,1.304
+PF-U000980,2024-08-08,Odisha,Bhubaneswar,Tier2/3,18-24,Male,iOS,Organic,SBI,Verified,0.98
+PF-U000981,2025-12-26,Karnataka,Bengaluru,Metro,55+,Male,Android,Social_Media,Punjab National Bank,Verified,2.15
+PF-U000982,2025-09-25,Karnataka,Bengaluru,Metro,25-34,Female,Android,Organic,Axis Bank,Pending,0.264
+PF-U000983,2025-08-13,Uttar Pradesh,Lucknow,Tier2/3,18-24,Male,Android,Bank_Partnership,SBI,Verified,1.238
+PF-U000984,2025-03-01,Chhattisgarh,Raipur,Tier2/3,25-34,Female,Android,Organic,HDFC Bank,Verified,0.327
+PF-U000985,2024-07-10,Karnataka,Bengaluru,Metro,18-24,Male,Android,Paid_Ads,SBI,Verified,0.51
+PF-U000986,2025-11-20,Odisha,Bhubaneswar,Tier2/3,18-24,Female,Android,Organic,HDFC Bank,Verified,0.533
+PF-U000987,2024-12-05,Tamil Nadu,Chennai,Metro,25-34,Male,iOS,Referral,HDFC Bank,Verified,1.062
+PF-U000988,2024-03-27,Other,Other City,Tier2/3,35-44,Female,Android,Bank_Partnership,Union Bank of India,Verified,0.279
+PF-U000989,2024-12-05,Rajasthan,Jaipur,Tier2/3,55+,Male,Android,Social_Media,ICICI Bank,Verified,1.555
+PF-U000990,2025-09-12,Karnataka,Bengaluru,Metro,18-24,Female,Android,Organic,Punjab National Bank,Verified,1.778
+PF-U000991,2025-06-05,Karnataka,Bengaluru,Metro,25-34,Male,Android,Referral,Kotak Mahindra Bank,Verified,0.47
+PF-U000992,2025-08-18,Karnataka,Bengaluru,Metro,35-44,Male,Android,Organic,Axis Bank,Verified,0.961
+PF-U000993,2025-09-11,Bihar,Patna,Tier2/3,25-34,Male,iOS,Organic,ICICI Bank,Verified,1.481
+PF-U000994,2024-08-29,Telangana,Hyderabad,Metro,25-34,Male,iOS,Organic,SBI,Pending,0.117
+PF-U000995,2025-11-21,West Bengal,Kolkata,Tier2/3,18-24,Male,Android,Referral,Union Bank of India,Verified,0.624
+PF-U000996,2025-02-09,Assam,Guwahati,Tier2/3,18-24,Female,Android,Social_Media,Axis Bank,Verified,0.349
+PF-U000997,2025-06-14,Andhra Pradesh,Vijayawada,Tier2/3,35-44,Male,Android,Bank_Partnership,Bank of Baroda,Verified,1.977
+PF-U000998,2024-01-10,Andhra Pradesh,Vijayawada,Tier2/3,25-34,Female,Android,Organic,ICICI Bank,Verified,2.548
+PF-U000999,2025-12-28,Bihar,Patna,Tier2/3,18-24,Female,Android,Organic,HDFC Bank,Verified,1.979
+PF-U001000,2024-10-22,Madhya Pradesh,Indore,Tier2/3,25-34,Male,Android,Organic,Union Bank of India,Verified,1.8
