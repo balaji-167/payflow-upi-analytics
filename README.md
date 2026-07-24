@@ -8,51 +8,51 @@ A simulated UPI payments app, built to answer three product questions: where use
 
 ---
 
-## The dashboard
+## The Dashboard
 
 Four pages, each answering one question. Screenshots below; the `.pbix` itself is available on request (77 MB, too large to commit here).
 
-### Executive overview
+### Executive Overview
 
 ![Executive overview](dashboard/screenshots/01-executive-overview.png)
 
-₹255.7 Cr in GMV across 1.98M successful transactions, at a 99.21% success rate and a ₹1,289 average ticket. Monthly GMV compounded at roughly 20% for two years with no single breakout month. The curve looks like it bends, but that's the linear axis, not a change in the business. Ticket size and success rate stayed flat throughout, so growth came from more users transacting, not bigger or riskier payments.
+₹255.7 Cr in GMV across 1.98M successful transactions, at a 99.21% success rate and a ₹1,289 average ticket. Monthly GMV compounded at roughly 20% for two years with no single breakout month. The curve looks like it bends, but that's the linear axis, not a change in the business. Ticket size and success rate stayed flat throughout, so **growth came from more users transacting, not bigger or riskier payments**.
 
 ### Funnel and A/B test
 
 ![Funnel and A/B test](dashboard/screenshots/02-funnel-ab-test.png)
 
-Six in ten sessions end in a payment. The biggest leak is the very first step: 18% of sessions end at app open, nearly double any later stage. The three checkout steps together lose 29%, which is what the simplified flow targets.
+Six in ten sessions end in a payment. **The biggest leak is the very first step: 18% of sessions end at app open, nearly double any later stage.** The three checkout steps together lose 29%, which is what the simplified flow targets.
 
-Cutting checkout from five steps to three lifted completion from 82.1% to 88.2%, a 6.1 point gain, and cut average completion time by 25 seconds across 20,000 users. At current volume that's roughly ₹3.4 crore in additional monthly GMV.
+Cutting checkout from five steps to three lifted completion from 82.1% to 88.2%, a 6.1 point gain, and cut average completion time by 25 seconds across 20,000 users. At current volume that's roughly **₹3.4 crore in additional monthly GMV**.
 
-### Segments and churn
+### Segments and Churn
 
 ![Segments and churn](dashboard/screenshots/03-segments-churn.png)
 
 Churn concentrates in the smallest segment. Disengaged/At-Risk is only 3,556 users, about 7% of the base, but churns at 32.3%. That makes it cheap to run a retention campaign against.
 
-The more useful finding is what sits behind it. At-Risk users aren't low value by nature: they averaged ₹15,458 in GMV while active. What separates them is 43 days since their last transaction, against 3.8 days for Power Users. Churn here is a recency problem, not a value problem.
+The more useful finding is what sits behind it. At-Risk users aren't low value by nature: they averaged ₹15,458 in GMV while active. What separates them is 43 days since their last transaction, against 3.8 days for Power Users. **Churn here is a recency problem, not a value problem.**
 
-Cooling-Off Veterans sit at 24.6 days and 23.5% churn, which is the early-warning band. Intervening there reaches 14,448 users who are still salvageable, rather than chasing 3,556 who have mostly already gone.
+Cooling-Off Veterans sit at 24.6 days and 23.5% churn, which is the early-warning band. **Intervening there reaches 14,448 users who are still salvageable, rather than chasing 3,556 who have mostly already gone.**
 
-### Competitor benchmark
+### Competitor Benchmark
 
 ![Competitor benchmark](dashboard/screenshots/04-competitor-benchmark.png)
 
-PayFlow's synthetic state distribution tracks real PhonePe Pulse data to an average of 0.13 percentage points across 33 states. Karnataka comes in at 20.26% against 20.57%, Maharashtra at 7.71% against 7.64%. The data is calibrated against reality, not invented.
+PayFlow's synthetic state distribution tracks real PhonePe Pulse data to an average of 0.13 percentage points across 33 states. Karnataka comes in at 20.26% against 20.57%, Maharashtra at 7.71% against 7.64%. **The data is calibrated against reality, not invented.**
 
-The market it models is a duopoly. PhonePe and Google Pay hold about 80% of volume between them, leaving Paytm and everyone else to split the rest.
+**The market it models is a duopoly.** PhonePe and Google Pay hold about 80% of volume between them, leaving Paytm and everyone else to split the rest.
 
 ---
 
-## Statistical analysis
+## Statistical Analysis
 
 The dashboard shows the A/B result. The Excel workbook proves it: a two-proportion z-test on the 20,000 experiment users returns z = 12.17 and p < 0.001, with a 95% confidence interval on the lift of 5.14% to 7.11%. The interval never crosses zero, so the effect is real, not noise.
 
-The workbook also breaks churn down four ways. Overall churn is 12.69%. Acquisition channel, city tier and device OS all come back flat near that base rate. KYC status doesn't: users stuck on Pending churn at 36.3% against 10.6% for Verified. Three dimensions showing no signal is what makes the fourth convincing.
+The workbook also breaks churn down four ways. Overall churn is 12.69%. Acquisition channel, city tier and device OS all come back flat near that base rate. KYC status doesn't: **users stuck on Pending churn at 36.3% against 10.6% for Verified**. Three dimensions showing no signal is what makes the fourth convincing.
 
-The practical read: the retention lever is verification, not acquisition spend.
+**The practical read: the retention lever is verification, not acquisition spend.**
 
 ---
 
@@ -78,7 +78,7 @@ Power BI reads the marts in Import mode. Excel carries the significance testing 
 
 ---
 
-## Repo structure
+## Repo Structure
 
 ```
 data/
@@ -104,7 +104,7 @@ Build order: `snowflake/01` through `03` and `payflow_dbt/ml_tables_setup.sql`, 
 
 ---
 
-## Data sources
+## Data Sources
 
 Two layers, kept in separate Snowflake schemas on purpose.
 
@@ -126,7 +126,7 @@ The full generated datasets aren't committed: transactions is 185 MB, past GitHu
 
 ---
 
-## Known limitations
+## Known Limitations
 
 The data is synthetic. It's calibrated to real market structure, but it doesn't capture individual-level retention decay, which is why there's no retention curve in the dashboard.
 
